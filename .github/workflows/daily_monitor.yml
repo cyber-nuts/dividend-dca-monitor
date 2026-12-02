@@ -2,20 +2,20 @@ name: 008163 每日交易日信号监控
 
 on:
   schedule:
-    # 北京时间 14:15 (UTC 06:15)，周一至周五运行
-    # 预留约 10-15 分钟 GitHub Actions 排队缓冲，确保在 14:20-14:30 收到邮件，留足 15:00 前下单时间
-    - cron: "15 6 * * 1-5"
+    # 北京时间 14:11 (UTC 06:11)，周一至周五运行
+    # 刻意避开 :00 / :15 / :30 / :45 全球 GitHub Actions 定时拥堵高峰，大幅降低延迟与丢单概率
+    - cron: "11 6 * * 1-5"
   workflow_dispatch:
     inputs:
       force_email:
         description: "即使无买卖信号也强制发送测试邮件 (true/false)"
         required: false
-        default: "true"
+        default: false
         type: boolean
       ignore_holiday:
         description: "忽略休市校验，用于周末/盘前手动测试 (true/false)"
         required: false
-        default: "true"
+        default: false
         type: boolean
       temp_override:
         description: "可选：临时指定南方红利温度计读数(0-100)，留空则按 portfolio.json 或自动拥挤度计算"
