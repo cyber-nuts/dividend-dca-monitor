@@ -1,0 +1,6322 @@
+{
+  "515450": {
+    "horizons": {
+      "1M": {
+        "composite": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 1,
+          "total_invested": 10000.0,
+          "final_val": 10341.1,
+          "net_profit": 341.1,
+          "roi": 0.03411003119484168,
+          "xirr": null,
+          "twr_ret": 0.03426517097048731,
+          "twr_cagr": null,
+          "vol_ann": 0.10828364228885985,
+          "sharpe": 3.6499668466130313,
+          "sortino": null,
+          "mdd": -0.01514552165997407,
+          "mdd_period": "2026-11-20~2026-11-30",
+          "worst_roi": -0.003315019890650195,
+          "calmar": null,
+          "avg_weight": 0.7142294149178385,
+          "trade_count": 3,
+          "rebal_buys": 2,
+          "rebal_sells": 1,
+          "total_fees": 3.78,
+          "non_dca_events": 2,
+          "sample_events": [
+            [
+              "2026-11-12",
+              "DIP_RELOAD",
+              5003.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-19",
+              "OVERHEAT_TRIM",
+              2612.0,
+              "moderate_overheat_trim"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 1,
+          "total_invested": 10000.0,
+          "final_val": 10272.87,
+          "net_profit": 272.87,
+          "roi": 0.027286505627516444,
+          "xirr": null,
+          "twr_ret": 0.0275947840627353,
+          "twr_cagr": null,
+          "vol_ann": 0.13759562399433897,
+          "sharpe": 2.3251262700669746,
+          "sortino": null,
+          "mdd": -0.020323599052880614,
+          "mdd_period": "2026-11-20~2026-11-30",
+          "worst_roi": -0.0068769736842104745,
+          "calmar": null,
+          "avg_weight": 1.0,
+          "trade_count": 1,
+          "rebal_buys": 1,
+          "rebal_sells": 0,
+          "total_fees": 3.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 1,
+          "total_invested": 10000.0,
+          "final_val": 10304.06,
+          "net_profit": 304.06,
+          "roi": 0.030406060262661905,
+          "xirr": null,
+          "twr_ret": 0.030560644359315825,
+          "twr_cagr": null,
+          "vol_ann": 0.11658900854627507,
+          "sharpe": 3.0230726068335914,
+          "sortino": null,
+          "mdd": -0.020323599052880725,
+          "mdd_period": "2026-11-20~2026-11-30",
+          "worst_roi": -0.003315019890650195,
+          "calmar": null,
+          "avg_weight": 0.8096254342044673,
+          "trade_count": 2,
+          "rebal_buys": 2,
+          "rebal_sells": 0,
+          "total_fees": 3.0,
+          "non_dca_events": 1,
+          "sample_events": [
+            [
+              "2026-11-12",
+              "DIP_RELOAD",
+              5003.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 1,
+          "total_invested": 10000.0,
+          "final_val": 10272.87,
+          "net_profit": 272.87,
+          "roi": 0.027286505627516444,
+          "xirr": null,
+          "twr_ret": 0.0275947840627353,
+          "twr_cagr": null,
+          "vol_ann": 0.13759562399433897,
+          "sharpe": 2.3251262700669746,
+          "sortino": null,
+          "mdd": -0.020323599052880614,
+          "mdd_period": "2026-11-20~2026-11-30",
+          "worst_roi": -0.0068769736842104745,
+          "calmar": null,
+          "avg_weight": 1.0,
+          "trade_count": 1,
+          "rebal_buys": 1,
+          "rebal_sells": 0,
+          "total_fees": 3.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        }
+      },
+      "3M": {
+        "composite": {
+          "start_date": "2026-09-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 3,
+          "total_invested": 30000.0,
+          "final_val": 31811.15,
+          "net_profit": 1811.15,
+          "roi": 0.06037180379249674,
+          "xirr": null,
+          "twr_ret": 0.08040509716213107,
+          "twr_cagr": null,
+          "vol_ann": 0.10342379243960506,
+          "sharpe": 2.9922138881776266,
+          "sortino": null,
+          "mdd": -0.01969031213430017,
+          "mdd_period": "2026-10-19~2026-10-23",
+          "worst_roi": -0.01591992764100636,
+          "calmar": null,
+          "avg_weight": 0.9054183886398551,
+          "trade_count": 8,
+          "rebal_buys": 5,
+          "rebal_sells": 3,
+          "total_fees": 16.1,
+          "non_dca_events": 5,
+          "sample_events": [
+            [
+              "2026-10-15",
+              "OVERHEAT_TRIM",
+              5110.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-10-26",
+              "DIP_RELOAD",
+              5111.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-04",
+              "OVERHEAT_TRIM",
+              2699.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-11-12",
+              "DIP_RELOAD",
+              7703.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-19",
+              "OVERHEAT_TRIM",
+              8036.0,
+              "moderate_overheat_trim"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2026-09-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 3,
+          "total_invested": 30000.0,
+          "final_val": 31646.09,
+          "net_profit": 1646.09,
+          "roi": 0.05486973689246777,
+          "xirr": null,
+          "twr_ret": 0.07470475447762914,
+          "twr_cagr": null,
+          "vol_ann": 0.11516902561338928,
+          "sharpe": 2.5053341085017005,
+          "sortino": null,
+          "mdd": -0.02629242641535201,
+          "mdd_period": "2026-10-19~2026-10-23",
+          "worst_roi": -0.01591992764100636,
+          "calmar": null,
+          "avg_weight": 1.0,
+          "trade_count": 3,
+          "rebal_buys": 3,
+          "rebal_sells": 0,
+          "total_fees": 9.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2026-09-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 3,
+          "total_invested": 30000.0,
+          "final_val": 31677.29,
+          "net_profit": 1677.29,
+          "roi": 0.05590958843751648,
+          "xirr": null,
+          "twr_ret": 0.07576415864890329,
+          "twr_cagr": null,
+          "vol_ann": 0.11206606388438961,
+          "sharpe": 2.608492184349595,
+          "sortino": null,
+          "mdd": -0.02629242641535201,
+          "mdd_period": "2026-10-19~2026-10-23",
+          "worst_roi": -0.01591992764100636,
+          "calmar": null,
+          "avg_weight": 0.9780115108758282,
+          "trade_count": 4,
+          "rebal_buys": 4,
+          "rebal_sells": 0,
+          "total_fees": 9.0,
+          "non_dca_events": 1,
+          "sample_events": [
+            [
+              "2026-11-12",
+              "DIP_RELOAD",
+              5003.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2026-09-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 3,
+          "total_invested": 30000.0,
+          "final_val": 31512.35,
+          "net_profit": 1512.35,
+          "roi": 0.05041163892403833,
+          "xirr": null,
+          "twr_ret": 0.06140698801963973,
+          "twr_cagr": null,
+          "vol_ann": 0.1122601415349244,
+          "sharpe": 2.1021730066401876,
+          "sortino": null,
+          "mdd": -0.02629242641535179,
+          "mdd_period": "2026-10-19~2026-10-23",
+          "worst_roi": -0.01591992764100636,
+          "calmar": null,
+          "avg_weight": 0.9661844197619597,
+          "trade_count": 4,
+          "rebal_buys": 3,
+          "rebal_sells": 1,
+          "total_fees": 11.96,
+          "non_dca_events": 1,
+          "sample_events": [
+            [
+              "2026-09-24",
+              "OVERHEAT_TRIM",
+              4930.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      },
+      "6M": {
+        "composite": {
+          "start_date": "2026-06-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 6,
+          "total_invested": 60000.0,
+          "final_val": 65135.16,
+          "net_profit": 5135.16,
+          "roi": 0.08558608232913634,
+          "xirr": 0.3302106946220307,
+          "twr_ret": 0.0775615605975124,
+          "twr_cagr": 0.16173479678329894,
+          "vol_ann": 0.12304170014977428,
+          "sharpe": 1.0982702109566072,
+          "sortino": 1.7189001950951834,
+          "mdd": -0.09458339090783485,
+          "mdd_period": "2026-06-01~2026-06-30",
+          "worst_roi": -0.09485501589056244,
+          "calmar": 1.7099703788469438,
+          "avg_weight": 0.9094550408044786,
+          "trade_count": 13,
+          "rebal_buys": 8,
+          "rebal_sells": 5,
+          "total_fees": 42.17,
+          "non_dca_events": 8,
+          "sample_events": [
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              5037.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-23",
+              "OVERHEAT_TRIM",
+              3207.0,
+              "extreme_overheat_trim"
+            ],
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              18253.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-10-15",
+              "OVERHEAT_TRIM",
+              13036.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-10-26",
+              "DIP_RELOAD",
+              13040.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-04",
+              "OVERHEAT_TRIM",
+              10765.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-11-12",
+              "DIP_RELOAD",
+              15771.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-19",
+              "OVERHEAT_TRIM",
+              16454.0,
+              "moderate_overheat_trim"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2026-06-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 6,
+          "total_invested": 60000.0,
+          "final_val": 64437.63,
+          "net_profit": 4437.63,
+          "roi": 0.07396049258429138,
+          "xirr": 0.2818057794930837,
+          "twr_ret": 0.0650901903281913,
+          "twr_cagr": 0.13490853694079719,
+          "vol_ann": 0.13780426385945654,
+          "sharpe": 0.8274763817912677,
+          "sortino": 1.224818423343079,
+          "mdd": -0.09458339090783485,
+          "mdd_period": "2026-06-01~2026-06-30",
+          "worst_roi": -0.09485501589056244,
+          "calmar": 1.4263448967721666,
+          "avg_weight": 1.0,
+          "trade_count": 6,
+          "rebal_buys": 6,
+          "rebal_sells": 0,
+          "total_fees": 18.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2026-06-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 6,
+          "total_invested": 60000.0,
+          "final_val": 64679.67,
+          "net_profit": 4679.67,
+          "roi": 0.07799449579016682,
+          "xirr": 0.29847281697652756,
+          "twr_ret": 0.07498645335127185,
+          "twr_cagr": 0.1561699109314456,
+          "vol_ann": 0.13351392851769972,
+          "sharpe": 0.9866372343575458,
+          "sortino": 1.5261431203563833,
+          "mdd": -0.09458339090783485,
+          "mdd_period": "2026-06-01~2026-06-30",
+          "worst_roi": -0.09485501589056244,
+          "calmar": 1.6511346171086494,
+          "avg_weight": 0.9789408604952377,
+          "trade_count": 6,
+          "rebal_buys": 6,
+          "rebal_sells": 0,
+          "total_fees": 16.5,
+          "non_dca_events": 1,
+          "sample_events": [
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              10002.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2026-06-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 6,
+          "total_invested": 60000.0,
+          "final_val": 63202.0,
+          "net_profit": 3202.0,
+          "roi": 0.05336666913743371,
+          "xirr": 0.19884028444745355,
+          "twr_ret": 0.03980567078565822,
+          "twr_cagr": 0.08148572917601293,
+          "vol_ann": 0.11415242738988539,
+          "sharpe": 0.5569532892720448,
+          "sortino": 0.8153298939880109,
+          "mdd": -0.05769963266040312,
+          "mdd_period": "2026-06-01~2026-06-30",
+          "worst_roi": -0.057840977715504005,
+          "calmar": 1.4122399990933256,
+          "avg_weight": 0.8310837733533154,
+          "trade_count": 11,
+          "rebal_buys": 8,
+          "rebal_sells": 3,
+          "total_fees": 41.54,
+          "non_dca_events": 6,
+          "sample_events": [
+            [
+              "2026-06-02",
+              "DIP_RELOAD",
+              5000.0,
+              "above_ma60"
+            ],
+            [
+              "2026-06-09",
+              "OVERHEAT_TRIM",
+              4885.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-16",
+              "DIP_RELOAD",
+              14903.0,
+              "above_ma60"
+            ],
+            [
+              "2026-08-18",
+              "OVERHEAT_TRIM",
+              14681.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-08-25",
+              "DIP_RELOAD",
+              14683.0,
+              "above_ma60"
+            ],
+            [
+              "2026-09-24",
+              "OVERHEAT_TRIM",
+              19652.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      },
+      "1Y": {
+        "composite": {
+          "start_date": "2025-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 12,
+          "total_invested": 120000.0,
+          "final_val": 130659.79,
+          "net_profit": 10659.79,
+          "roi": 0.08883161313469046,
+          "xirr": 0.17040061498735498,
+          "twr_ret": 0.0902794334088346,
+          "twr_cagr": 0.09060309833394742,
+          "vol_ann": 0.11375286106925209,
+          "sharpe": 0.6471254188314063,
+          "sortino": 0.9124932998987831,
+          "mdd": -0.10376020978978517,
+          "mdd_period": "2026-03-17~2026-06-30",
+          "worst_roi": -0.07907778700621126,
+          "calmar": 0.8731969462812996,
+          "avg_weight": 0.9347252492656456,
+          "trade_count": 19,
+          "rebal_buys": 14,
+          "rebal_sells": 5,
+          "total_fees": 98.51,
+          "non_dca_events": 8,
+          "sample_events": [
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              19794.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-23",
+              "OVERHEAT_TRIM",
+              12604.0,
+              "extreme_overheat_trim"
+            ],
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              42426.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-10-15",
+              "OVERHEAT_TRIM",
+              28622.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-10-26",
+              "DIP_RELOAD",
+              28629.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-04",
+              "OVERHEAT_TRIM",
+              26626.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-11-12",
+              "DIP_RELOAD",
+              31634.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-19",
+              "OVERHEAT_TRIM",
+              33007.0,
+              "moderate_overheat_trim"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2025-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 12,
+          "total_invested": 120000.0,
+          "final_val": 129602.14,
+          "net_profit": 9602.14,
+          "roi": 0.08001786487291151,
+          "xirr": 0.15313243683754363,
+          "twr_ret": 0.08012031974410894,
+          "twr_cagr": 0.08040623502025634,
+          "vol_ann": 0.12400117650747282,
+          "sharpe": 0.5272630674826227,
+          "sortino": 0.7122366821244158,
+          "mdd": -0.10376031556021192,
+          "mdd_period": "2026-03-17~2026-06-30",
+          "worst_roi": -0.07967465724625578,
+          "calmar": 0.7749228073000294,
+          "avg_weight": 1.0,
+          "trade_count": 12,
+          "rebal_buys": 12,
+          "rebal_sells": 0,
+          "total_fees": 36.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2025-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 12,
+          "total_invested": 120000.0,
+          "final_val": 129893.35,
+          "net_profit": 9893.35,
+          "roi": 0.08244462025924726,
+          "xirr": 0.1578792923038151,
+          "twr_ret": 0.08560110964809375,
+          "twr_cagr": 0.08590734995129035,
+          "vol_ann": 0.12058343507748297,
+          "sharpe": 0.5810901108312735,
+          "sortino": 0.8023364099000081,
+          "mdd": -0.10376020978978517,
+          "mdd_period": "2026-03-17~2026-06-30",
+          "worst_roi": -0.07907778700621126,
+          "calmar": 0.8279411744187474,
+          "avg_weight": 0.9744606754035839,
+          "trade_count": 12,
+          "rebal_buys": 12,
+          "rebal_sells": 0,
+          "total_fees": 34.5,
+          "non_dca_events": 1,
+          "sample_events": [
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              10002.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2025-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 12,
+          "total_invested": 120000.0,
+          "final_val": 127404.08,
+          "net_profit": 7404.08,
+          "roi": 0.06170065778675338,
+          "xirr": 0.11749406038234725,
+          "twr_ret": 0.05300197552224484,
+          "twr_cagr": 0.05318874483808833,
+          "vol_ann": 0.10091643746222984,
+          "sharpe": 0.36812964823497435,
+          "sortino": 0.47633354496731867,
+          "mdd": -0.06798757152402657,
+          "mdd_period": "2026-03-17~2026-06-30",
+          "worst_roi": -0.04447148484104424,
+          "calmar": 0.782330411953185,
+          "avg_weight": 0.7801776813338405,
+          "trade_count": 24,
+          "rebal_buys": 16,
+          "rebal_sells": 8,
+          "total_fees": 179.23,
+          "non_dca_events": 16,
+          "sample_events": [
+            [
+              "2026-03-31",
+              "DIP_RELOAD",
+              20048.0,
+              "above_ma60"
+            ],
+            [
+              "2026-04-08",
+              "OVERHEAT_TRIM",
+              25032.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-04-16",
+              "DIP_RELOAD",
+              25037.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-11",
+              "OVERHEAT_TRIM",
+              30173.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-05-20",
+              "DIP_RELOAD",
+              30182.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-27",
+              "OVERHEAT_TRIM",
+              29797.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-06-03",
+              "DIP_RELOAD",
+              39802.0,
+              "above_ma60"
+            ],
+            [
+              "2026-06-10",
+              "OVERHEAT_TRIM",
+              34799.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-16",
+              "DIP_RELOAD",
+              44869.0,
+              "above_ma60"
+            ],
+            [
+              "2026-08-18",
+              "OVERHEAT_TRIM",
+              44426.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-08-25",
+              "DIP_RELOAD",
+              44431.0,
+              "above_ma60"
+            ],
+            [
+              "2026-09-24",
+              "OVERHEAT_TRIM",
+              49479.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      },
+      "2Y": {
+        "composite": {
+          "start_date": "2024-12-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 24,
+          "total_invested": 240000.0,
+          "final_val": 267542.4,
+          "net_profit": 27542.4,
+          "roi": 0.11476001280248704,
+          "xirr": 0.10892963099970814,
+          "twr_ret": 0.18996875746322806,
+          "twr_cagr": 0.09118271187247551,
+          "vol_ann": 0.11154902883249611,
+          "sharpe": 0.6611021716893775,
+          "sortino": 0.8953166644301576,
+          "mdd": -0.10366815436469767,
+          "mdd_period": "2026-03-17~2026-06-30",
+          "worst_roi": -0.05145297123715453,
+          "calmar": 0.8795633763450711,
+          "avg_weight": 0.9664203947721134,
+          "trade_count": 32,
+          "rebal_buys": 26,
+          "rebal_sells": 6,
+          "total_fees": 216.13,
+          "non_dca_events": 9,
+          "sample_events": [
+            [
+              "2024-12-09",
+              "OVERHEAT_TRIM",
+              2574.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              50623.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-23",
+              "OVERHEAT_TRIM",
+              32233.0,
+              "extreme_overheat_trim"
+            ],
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              92923.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-10-15",
+              "OVERHEAT_TRIM",
+              61180.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-10-26",
+              "DIP_RELOAD",
+              61197.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-04",
+              "OVERHEAT_TRIM",
+              59759.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-11-12",
+              "DIP_RELOAD",
+              64774.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-19",
+              "OVERHEAT_TRIM",
+              67586.0,
+              "moderate_overheat_trim"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2024-12-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 24,
+          "total_invested": 240000.0,
+          "final_val": 266032.13,
+          "net_profit": 26032.13,
+          "roi": 0.10846721581791008,
+          "xirr": 0.1030617939853329,
+          "twr_ret": 0.18322397341993835,
+          "twr_cagr": 0.08807526720261571,
+          "vol_ann": 0.1174084429415982,
+          "sharpe": 0.6094458968360299,
+          "sortino": 0.8123564280788316,
+          "mdd": -0.1036681227296733,
+          "mdd_period": "2026-03-17~2026-06-30",
+          "worst_roi": -0.05079208073452113,
+          "calmar": 0.8495887152532147,
+          "avg_weight": 1.0,
+          "trade_count": 24,
+          "rebal_buys": 24,
+          "rebal_sells": 0,
+          "total_fees": 72.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2024-12-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 24,
+          "total_invested": 240000.0,
+          "final_val": 265972.43,
+          "net_profit": 25972.43,
+          "roi": 0.10821846176829575,
+          "xirr": 0.1028295966138714,
+          "twr_ret": 0.18219360474773127,
+          "twr_cagr": 0.08759978121518786,
+          "vol_ann": 0.11671389942695352,
+          "sharpe": 0.6086201504234795,
+          "sortino": 0.8112246780720674,
+          "mdd": -0.10366815763825432,
+          "mdd_period": "2026-03-17~2026-06-30",
+          "worst_roi": -0.051521303794986095,
+          "calmar": 0.8450018135835269,
+          "avg_weight": 0.9941888330772309,
+          "trade_count": 23,
+          "rebal_buys": 23,
+          "rebal_sells": 0,
+          "total_fees": 70.51,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "naive_trend_dca": {
+          "start_date": "2024-12-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 24,
+          "total_invested": 240000.0,
+          "final_val": 258644.13,
+          "net_profit": 18644.13,
+          "roi": 0.07768388933015768,
+          "xirr": 0.07418586110121198,
+          "twr_ret": 0.11560342923835054,
+          "twr_cagr": 0.05641971206451135,
+          "vol_ann": 0.10058236708110951,
+          "sharpe": 0.3987591331670117,
+          "sortino": 0.49645591957449037,
+          "mdd": -0.0807948106465346,
+          "mdd_period": "2024-12-18~2025-04-07",
+          "worst_roi": -0.03384637673441715,
+          "calmar": 0.6983086118159159,
+          "avg_weight": 0.8148589562101587,
+          "trade_count": 43,
+          "rebal_buys": 29,
+          "rebal_sells": 14,
+          "total_fees": 602.69,
+          "non_dca_events": 26,
+          "sample_events": [
+            [
+              "2026-03-31",
+              "DIP_RELOAD",
+              81495.0,
+              "above_ma60"
+            ],
+            [
+              "2026-04-08",
+              "OVERHEAT_TRIM",
+              86510.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-04-16",
+              "DIP_RELOAD",
+              86527.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-11",
+              "OVERHEAT_TRIM",
+              91990.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-05-20",
+              "DIP_RELOAD",
+              92016.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-27",
+              "OVERHEAT_TRIM",
+              90842.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-06-03",
+              "DIP_RELOAD",
+              100854.0,
+              "above_ma60"
+            ],
+            [
+              "2026-06-10",
+              "OVERHEAT_TRIM",
+              95913.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-16",
+              "DIP_RELOAD",
+              106091.0,
+              "above_ma60"
+            ],
+            [
+              "2026-08-18",
+              "OVERHEAT_TRIM",
+              105228.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-08-25",
+              "DIP_RELOAD",
+              105239.0,
+              "above_ma60"
+            ],
+            [
+              "2026-09-24",
+              "OVERHEAT_TRIM",
+              110448.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      },
+      "3Y": {
+        "composite": {
+          "start_date": "2023-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 36,
+          "total_invested": 360000.0,
+          "final_val": 427637.11,
+          "net_profit": 67637.11,
+          "roi": 0.18788086008085458,
+          "xirr": 0.11551765054371756,
+          "twr_ret": 0.4752358358459239,
+          "twr_cagr": 0.13848078219177706,
+          "vol_ann": 0.11871091891602598,
+          "sharpe": 0.9873961281265119,
+          "sortino": 1.4820356571064441,
+          "mdd": -0.10364913763983896,
+          "mdd_period": "2026-03-17~2026-06-30",
+          "worst_roi": -0.025144779855324928,
+          "calmar": 1.3360533946068267,
+          "avg_weight": 0.9191362801011983,
+          "trade_count": 51,
+          "rebal_buys": 40,
+          "rebal_sells": 11,
+          "total_fees": 418.55,
+          "non_dca_events": 19,
+          "sample_events": [
+            [
+              "2024-10-31",
+              "DIP_RELOAD",
+              48748.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-11-07",
+              "OVERHEAT_TRIM",
+              34053.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2024-11-18",
+              "DIP_RELOAD",
+              34063.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-12-09",
+              "OVERHEAT_TRIM",
+              37173.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              86680.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-23",
+              "OVERHEAT_TRIM",
+              55192.0,
+              "extreme_overheat_trim"
+            ],
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              151984.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-10-15",
+              "OVERHEAT_TRIM",
+              99259.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-10-26",
+              "DIP_RELOAD",
+              99286.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-04",
+              "OVERHEAT_TRIM",
+              98511.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-11-12",
+              "DIP_RELOAD",
+              103534.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-19",
+              "OVERHEAT_TRIM",
+              108028.0,
+              "moderate_overheat_trim"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2023-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 36,
+          "total_invested": 360000.0,
+          "final_val": 424363.07,
+          "net_profit": 64363.07,
+          "roi": 0.17878629169670557,
+          "xirr": 0.11021867003706268,
+          "twr_ret": 0.4628616581639964,
+          "twr_cagr": 0.1352864907063258,
+          "vol_ann": 0.13457706870865022,
+          "sharpe": 0.8650098134259206,
+          "sortino": 1.2494069272297652,
+          "mdd": -0.10364919473197953,
+          "mdd_period": "2026-03-17~2026-06-30",
+          "worst_roi": -0.029878375049519845,
+          "calmar": 1.305234363432879,
+          "avg_weight": 1.0,
+          "trade_count": 36,
+          "rebal_buys": 36,
+          "rebal_sells": 0,
+          "total_fees": 108.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2023-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 36,
+          "total_invested": 360000.0,
+          "final_val": 424505.88,
+          "net_profit": 64505.88,
+          "roi": 0.17918300174056645,
+          "xirr": 0.11045038229988433,
+          "twr_ret": 0.4654923067360959,
+          "twr_cagr": 0.13596707370321726,
+          "vol_ann": 0.12848273503935656,
+          "sharpe": 0.9044269493821044,
+          "sortino": 1.330069605399833,
+          "mdd": -0.10364919209504653,
+          "mdd_period": "2026-03-17~2026-06-30",
+          "worst_roi": -0.024188202222072297,
+          "calmar": 1.3118006127682613,
+          "avg_weight": 0.9572000777473917,
+          "trade_count": 35,
+          "rebal_buys": 35,
+          "rebal_sells": 0,
+          "total_fees": 106.53,
+          "non_dca_events": 3,
+          "sample_events": [
+            [
+              "2024-01-22",
+              "DIP_RELOAD",
+              10021.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-03-13",
+              "DIP_RELOAD",
+              20026.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-10-31",
+              "DIP_RELOAD",
+              15029.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2023-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 36,
+          "total_invested": 360000.0,
+          "final_val": 406776.5,
+          "net_profit": 46776.5,
+          "roi": 0.12993473256411758,
+          "xirr": 0.08127815946814114,
+          "twr_ret": 0.3323109452025399,
+          "twr_cagr": 0.10043310571239572,
+          "vol_ann": 0.12004511726704181,
+          "sharpe": 0.6936128369589863,
+          "sortino": 0.9579934827889363,
+          "mdd": -0.07955957292227211,
+          "mdd_period": "2024-12-18~2025-04-07",
+          "worst_roi": -0.021599114770161965,
+          "calmar": 1.2623635600773846,
+          "avg_weight": 0.8207398246705753,
+          "trade_count": 63,
+          "rebal_buys": 44,
+          "rebal_sells": 19,
+          "total_fees": 1316.7,
+          "non_dca_events": 37,
+          "sample_events": [
+            [
+              "2026-03-31",
+              "DIP_RELOAD",
+              150850.0,
+              "above_ma60"
+            ],
+            [
+              "2026-04-08",
+              "OVERHEAT_TRIM",
+              155900.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-04-16",
+              "DIP_RELOAD",
+              155931.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-11",
+              "OVERHEAT_TRIM",
+              161764.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-05-20",
+              "DIP_RELOAD",
+              161809.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-27",
+              "OVERHEAT_TRIM",
+              159745.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-06-03",
+              "DIP_RELOAD",
+              169765.0,
+              "above_ma60"
+            ],
+            [
+              "2026-06-10",
+              "OVERHEAT_TRIM",
+              164893.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-16",
+              "DIP_RELOAD",
+              175192.0,
+              "above_ma60"
+            ],
+            [
+              "2026-08-18",
+              "OVERHEAT_TRIM",
+              173856.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-08-25",
+              "DIP_RELOAD",
+              173875.0,
+              "above_ma60"
+            ],
+            [
+              "2026-09-24",
+              "OVERHEAT_TRIM",
+              179266.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      },
+      "4Y": {
+        "composite": {
+          "start_date": "2022-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 48,
+          "total_invested": 480000.0,
+          "final_val": 609151.47,
+          "net_profit": 129151.47,
+          "roi": 0.26906556049427044,
+          "xirr": 0.11956877330625595,
+          "twr_ret": 0.6729010652681544,
+          "twr_cagr": 0.1373806354856415,
+          "vol_ann": 0.11805716667025887,
+          "sharpe": 0.9817402224004743,
+          "sortino": 1.4836131172704645,
+          "mdd": -0.10364113510702577,
+          "mdd_period": "2026-03-17~2026-06-30",
+          "worst_roi": -0.023970213748448654,
+          "calmar": 1.3255415945008167,
+          "avg_weight": 0.9343424340737454,
+          "trade_count": 73,
+          "rebal_buys": 56,
+          "rebal_sells": 17,
+          "total_fees": 721.99,
+          "non_dca_events": 30,
+          "sample_events": [
+            [
+              "2024-10-31",
+              "DIP_RELOAD",
+              108596.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-11-07",
+              "OVERHEAT_TRIM",
+              72663.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2024-11-18",
+              "DIP_RELOAD",
+              72683.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-12-09",
+              "OVERHEAT_TRIM",
+              76402.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              127561.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-23",
+              "OVERHEAT_TRIM",
+              81222.0,
+              "extreme_overheat_trim"
+            ],
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              218947.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-10-15",
+              "OVERHEAT_TRIM",
+              142433.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-10-26",
+              "DIP_RELOAD",
+              142472.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-04",
+              "OVERHEAT_TRIM",
+              142448.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-11-12",
+              "DIP_RELOAD",
+              147479.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-19",
+              "OVERHEAT_TRIM",
+              153882.0,
+              "moderate_overheat_trim"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2022-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 48,
+          "total_invested": 480000.0,
+          "final_val": 605916.83,
+          "net_profit": 125916.83,
+          "roi": 0.26232672816658975,
+          "xirr": 0.11684172161852721,
+          "twr_ret": 0.6905447233918094,
+          "twr_cagr": 0.14036981120143222,
+          "vol_ann": 0.13226990066484234,
+          "sharpe": 0.90959031860889,
+          "sortino": 1.3510889611458865,
+          "mdd": -0.10364113379429174,
+          "mdd_period": "2026-03-17~2026-06-30",
+          "worst_roi": -0.023144062266613363,
+          "calmar": 1.3543832073473843,
+          "avg_weight": 1.0,
+          "trade_count": 48,
+          "rebal_buys": 48,
+          "rebal_sells": 0,
+          "total_fees": 144.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2022-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 48,
+          "total_invested": 480000.0,
+          "final_val": 605876.66,
+          "net_profit": 125876.66,
+          "roi": 0.2622430373382185,
+          "xirr": 0.11680777892935786,
+          "twr_ret": 0.6778900843019684,
+          "twr_cagr": 0.1382282591898223,
+          "vol_ann": 0.12840626151939552,
+          "sharpe": 0.9183702679033248,
+          "sortino": 1.364450573475646,
+          "mdd": -0.10364113802919439,
+          "mdd_period": "2026-03-17~2026-06-30",
+          "worst_roi": -0.027730326127088256,
+          "calmar": 1.3337200055723544,
+          "avg_weight": 0.9792172231491943,
+          "trade_count": 49,
+          "rebal_buys": 49,
+          "rebal_sells": 0,
+          "total_fees": 142.55,
+          "non_dca_events": 6,
+          "sample_events": [
+            [
+              "2022-12-16",
+              "DIP_RELOAD",
+              4004.0,
+              "pullback_reload"
+            ],
+            [
+              "2023-02-07",
+              "DIP_RELOAD",
+              5002.0,
+              "pullback_reload"
+            ],
+            [
+              "2023-03-30",
+              "DIP_RELOAD",
+              5009.0,
+              "pullback_reload"
+            ],
+            [
+              "2023-05-15",
+              "DIP_RELOAD",
+              15016.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-01-22",
+              "DIP_RELOAD",
+              15045.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-03-13",
+              "DIP_RELOAD",
+              20026.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2022-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 48,
+          "total_invested": 480000.0,
+          "final_val": 569745.92,
+          "net_profit": 89745.92,
+          "roi": 0.18697065797569623,
+          "xirr": 0.0855034174028777,
+          "twr_ret": 0.49512739703454667,
+          "twr_cagr": 0.10585824573557967,
+          "vol_ann": 0.12003561572370636,
+          "sharpe": 0.7329975907151338,
+          "sortino": 1.0449484003349674,
+          "mdd": -0.10547920916641618,
+          "mdd_period": "2023-05-08~2024-01-22",
+          "worst_roi": -0.023144062266613363,
+          "calmar": 1.0035934718525001,
+          "avg_weight": 0.8399710907591746,
+          "trade_count": 79,
+          "rebal_buys": 55,
+          "rebal_sells": 24,
+          "total_fees": 2316.87,
+          "non_dca_events": 44,
+          "sample_events": [
+            [
+              "2026-03-31",
+              "DIP_RELOAD",
+              227152.0,
+              "above_ma60"
+            ],
+            [
+              "2026-04-08",
+              "OVERHEAT_TRIM",
+              232241.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-04-16",
+              "DIP_RELOAD",
+              232286.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-11",
+              "OVERHEAT_TRIM",
+              238526.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-05-20",
+              "DIP_RELOAD",
+              238592.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-27",
+              "OVERHEAT_TRIM",
+              235549.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-06-03",
+              "DIP_RELOAD",
+              245577.0,
+              "above_ma60"
+            ],
+            [
+              "2026-06-10",
+              "OVERHEAT_TRIM",
+              240782.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-16",
+              "DIP_RELOAD",
+              251215.0,
+              "above_ma60"
+            ],
+            [
+              "2026-08-18",
+              "OVERHEAT_TRIM",
+              249358.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-08-25",
+              "DIP_RELOAD",
+              249386.0,
+              "above_ma60"
+            ],
+            [
+              "2026-09-24",
+              "OVERHEAT_TRIM",
+              254976.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      },
+      "5Y": {
+        "composite": {
+          "start_date": "2021-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 60,
+          "total_invested": 600000.0,
+          "final_val": 810116.83,
+          "net_profit": 210116.83,
+          "roi": 0.35019471549852565,
+          "xirr": 0.1198708346937725,
+          "twr_ret": 0.7091120343928232,
+          "twr_cagr": 0.11323279749526116,
+          "vol_ann": 0.12500057780753,
+          "sharpe": 0.7617172667920954,
+          "sortino": 1.0733149127720596,
+          "mdd": -0.12975761126874696,
+          "mdd_period": "2022-02-11~2022-03-15",
+          "worst_roi": -0.08843109384377623,
+          "calmar": 0.8726485975511641,
+          "avg_weight": 0.9262682870151769,
+          "trade_count": 88,
+          "rebal_buys": 68,
+          "rebal_sells": 20,
+          "total_fees": 1130.04,
+          "non_dca_events": 35,
+          "sample_events": [
+            [
+              "2024-10-31",
+              "DIP_RELOAD",
+              174857.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-11-07",
+              "OVERHEAT_TRIM",
+              115409.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2024-11-18",
+              "DIP_RELOAD",
+              115441.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-12-09",
+              "OVERHEAT_TRIM",
+              119835.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              172823.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-23",
+              "OVERHEAT_TRIM",
+              110041.0,
+              "extreme_overheat_trim"
+            ],
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              293085.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-10-15",
+              "OVERHEAT_TRIM",
+              190234.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-10-26",
+              "DIP_RELOAD",
+              190286.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-04",
+              "OVERHEAT_TRIM",
+              191093.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-11-12",
+              "DIP_RELOAD",
+              196134.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-19",
+              "OVERHEAT_TRIM",
+              204649.0,
+              "moderate_overheat_trim"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2021-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 60,
+          "total_invested": 600000.0,
+          "final_val": 811629.52,
+          "net_profit": 211629.52,
+          "roi": 0.3527158610456247,
+          "xirr": 0.12062533887358756,
+          "twr_ret": 0.7577829297842529,
+          "twr_cagr": 0.1195064636938159,
+          "vol_ann": 0.13888291436059003,
+          "sharpe": 0.7392904244780489,
+          "sortino": 1.034649577286064,
+          "mdd": -0.14277490793638314,
+          "mdd_period": "2022-02-11~2022-10-31",
+          "worst_roi": -0.08813828242732902,
+          "calmar": 0.8370270758435013,
+          "avg_weight": 1.0,
+          "trade_count": 60,
+          "rebal_buys": 60,
+          "rebal_sells": 0,
+          "total_fees": 180.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2021-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 60,
+          "total_invested": 600000.0,
+          "final_val": 808786.08,
+          "net_profit": 208786.08,
+          "roi": 0.347976803979662,
+          "xirr": 0.1192060229277071,
+          "twr_ret": 0.7169860058834088,
+          "twr_cagr": 0.11425735876523291,
+          "vol_ann": 0.13501656212189786,
+          "sharpe": 0.7216774486059249,
+          "sortino": 1.0066302061930306,
+          "mdd": -0.135342298592813,
+          "mdd_period": "2022-02-11~2022-10-31",
+          "worst_roi": -0.09159320875103316,
+          "calmar": 0.8442102724218122,
+          "avg_weight": 0.9721526828540066,
+          "trade_count": 58,
+          "rebal_buys": 58,
+          "rebal_sells": 0,
+          "total_fees": 178.59,
+          "non_dca_events": 5,
+          "sample_events": [
+            [
+              "2022-01-17",
+              "DIP_RELOAD",
+              10017.0,
+              "pullback_reload"
+            ],
+            [
+              "2022-04-21",
+              "DIP_RELOAD",
+              10010.0,
+              "pullback_reload"
+            ],
+            [
+              "2022-07-08",
+              "DIP_RELOAD",
+              10013.0,
+              "pullback_reload"
+            ],
+            [
+              "2023-05-15",
+              "DIP_RELOAD",
+              25065.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-03-13",
+              "DIP_RELOAD",
+              35108.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2021-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 60,
+          "total_invested": 600000.0,
+          "final_val": 746362.41,
+          "net_profit": 146362.41,
+          "roi": 0.24393734571770676,
+          "xirr": 0.08684617654295365,
+          "twr_ret": 0.439330763031756,
+          "twr_cagr": 0.07560741473104349,
+          "vol_ann": 0.12018416793580203,
+          "sharpe": 0.5008297910158787,
+          "sortino": 0.6621055635745318,
+          "mdd": -0.16669332217152033,
+          "mdd_period": "2022-02-11~2022-10-31",
+          "worst_roi": -0.08477347945457425,
+          "calmar": 0.45357194725081235,
+          "avg_weight": 0.8093589513761857,
+          "trade_count": 100,
+          "rebal_buys": 68,
+          "rebal_sells": 32,
+          "total_fees": 3605.66,
+          "non_dca_events": 60,
+          "sample_events": [
+            [
+              "2026-03-31",
+              "DIP_RELOAD",
+              309844.0,
+              "above_ma60"
+            ],
+            [
+              "2026-04-08",
+              "OVERHEAT_TRIM",
+              314975.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-04-16",
+              "DIP_RELOAD",
+              315036.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-11",
+              "OVERHEAT_TRIM",
+              321716.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-05-20",
+              "DIP_RELOAD",
+              321805.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-27",
+              "OVERHEAT_TRIM",
+              317701.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-06-03",
+              "DIP_RELOAD",
+              327738.0,
+              "above_ma60"
+            ],
+            [
+              "2026-06-10",
+              "OVERHEAT_TRIM",
+              323026.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-16",
+              "DIP_RELOAD",
+              333603.0,
+              "above_ma60"
+            ],
+            [
+              "2026-08-18",
+              "OVERHEAT_TRIM",
+              331182.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-08-25",
+              "DIP_RELOAD",
+              331219.0,
+              "above_ma60"
+            ],
+            [
+              "2026-09-24",
+              "OVERHEAT_TRIM",
+              337026.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      }
+    },
+    "ablation_5y": {
+      "composite": {
+        "start_date": "2021-12-01",
+        "end_date": "2026-11-30",
+        "months_contributed": 60,
+        "total_invested": 600000.0,
+        "final_val": 810116.83,
+        "net_profit": 210116.83,
+        "roi": 0.35019471549852565,
+        "xirr": 0.1198708346937725,
+        "twr_ret": 0.7091120343928232,
+        "twr_cagr": 0.11323279749526116,
+        "vol_ann": 0.12500057780753,
+        "sharpe": 0.7617172667920954,
+        "sortino": 1.0733149127720596,
+        "mdd": -0.12975761126874696,
+        "mdd_period": "2022-02-11~2022-03-15",
+        "worst_roi": -0.08843109384377623,
+        "calmar": 0.8726485975511641,
+        "avg_weight": 0.9262682870151769,
+        "trade_count": 88,
+        "rebal_buys": 68,
+        "rebal_sells": 20,
+        "total_fees": 1130.04,
+        "non_dca_events": 35,
+        "sample_events": [
+          [
+            "2024-10-31",
+            "DIP_RELOAD",
+            174857.0,
+            "pullback_reload"
+          ],
+          [
+            "2024-11-07",
+            "OVERHEAT_TRIM",
+            115409.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2024-11-18",
+            "DIP_RELOAD",
+            115441.0,
+            "pullback_reload"
+          ],
+          [
+            "2024-12-09",
+            "OVERHEAT_TRIM",
+            119835.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2026-07-16",
+            "OVERHEAT_TRIM",
+            172823.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2026-07-23",
+            "OVERHEAT_TRIM",
+            110041.0,
+            "extreme_overheat_trim"
+          ],
+          [
+            "2026-08-06",
+            "DIP_RELOAD",
+            293085.0,
+            "pullback_reload"
+          ],
+          [
+            "2026-10-15",
+            "OVERHEAT_TRIM",
+            190234.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2026-10-26",
+            "DIP_RELOAD",
+            190286.0,
+            "pullback_reload"
+          ],
+          [
+            "2026-11-04",
+            "OVERHEAT_TRIM",
+            191093.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2026-11-12",
+            "DIP_RELOAD",
+            196134.0,
+            "pullback_reload"
+          ],
+          [
+            "2026-11-19",
+            "OVERHEAT_TRIM",
+            204649.0,
+            "moderate_overheat_trim"
+          ]
+        ]
+      },
+      "fixed_dca": {
+        "start_date": "2021-12-01",
+        "end_date": "2026-11-30",
+        "months_contributed": 60,
+        "total_invested": 600000.0,
+        "final_val": 811629.52,
+        "net_profit": 211629.52,
+        "roi": 0.3527158610456247,
+        "xirr": 0.12062533887358756,
+        "twr_ret": 0.7577829297842529,
+        "twr_cagr": 0.1195064636938159,
+        "vol_ann": 0.13888291436059003,
+        "sharpe": 0.7392904244780489,
+        "sortino": 1.034649577286064,
+        "mdd": -0.14277490793638314,
+        "mdd_period": "2022-02-11~2022-10-31",
+        "worst_roi": -0.08813828242732902,
+        "calmar": 0.8370270758435013,
+        "avg_weight": 1.0,
+        "trade_count": 60,
+        "rebal_buys": 60,
+        "rebal_sells": 0,
+        "total_fees": 180.0,
+        "non_dca_events": 0,
+        "sample_events": []
+      },
+      "buy_only_smart_dca": {
+        "start_date": "2021-12-01",
+        "end_date": "2026-11-30",
+        "months_contributed": 60,
+        "total_invested": 600000.0,
+        "final_val": 808786.08,
+        "net_profit": 208786.08,
+        "roi": 0.347976803979662,
+        "xirr": 0.1192060229277071,
+        "twr_ret": 0.7169860058834088,
+        "twr_cagr": 0.11425735876523291,
+        "vol_ann": 0.13501656212189786,
+        "sharpe": 0.7216774486059249,
+        "sortino": 1.0066302061930306,
+        "mdd": -0.135342298592813,
+        "mdd_period": "2022-02-11~2022-10-31",
+        "worst_roi": -0.09159320875103316,
+        "calmar": 0.8442102724218122,
+        "avg_weight": 0.9721526828540066,
+        "trade_count": 58,
+        "rebal_buys": 58,
+        "rebal_sells": 0,
+        "total_fees": 178.59,
+        "non_dca_events": 5,
+        "sample_events": [
+          [
+            "2022-01-17",
+            "DIP_RELOAD",
+            10017.0,
+            "pullback_reload"
+          ],
+          [
+            "2022-04-21",
+            "DIP_RELOAD",
+            10010.0,
+            "pullback_reload"
+          ],
+          [
+            "2022-07-08",
+            "DIP_RELOAD",
+            10013.0,
+            "pullback_reload"
+          ],
+          [
+            "2023-05-15",
+            "DIP_RELOAD",
+            25065.0,
+            "pullback_reload"
+          ],
+          [
+            "2024-03-13",
+            "DIP_RELOAD",
+            35108.0,
+            "pullback_reload"
+          ]
+        ]
+      },
+      "naive_trend_dca": {
+        "start_date": "2021-12-01",
+        "end_date": "2026-11-30",
+        "months_contributed": 60,
+        "total_invested": 600000.0,
+        "final_val": 746362.41,
+        "net_profit": 146362.41,
+        "roi": 0.24393734571770676,
+        "xirr": 0.08684617654295365,
+        "twr_ret": 0.439330763031756,
+        "twr_cagr": 0.07560741473104349,
+        "vol_ann": 0.12018416793580203,
+        "sharpe": 0.5008297910158787,
+        "sortino": 0.6621055635745318,
+        "mdd": -0.16669332217152033,
+        "mdd_period": "2022-02-11~2022-10-31",
+        "worst_roi": -0.08477347945457425,
+        "calmar": 0.45357194725081235,
+        "avg_weight": 0.8093589513761857,
+        "trade_count": 100,
+        "rebal_buys": 68,
+        "rebal_sells": 32,
+        "total_fees": 3605.66,
+        "non_dca_events": 60,
+        "sample_events": [
+          [
+            "2026-03-31",
+            "DIP_RELOAD",
+            309844.0,
+            "above_ma60"
+          ],
+          [
+            "2026-04-08",
+            "OVERHEAT_TRIM",
+            314975.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-04-16",
+            "DIP_RELOAD",
+            315036.0,
+            "above_ma60"
+          ],
+          [
+            "2026-05-11",
+            "OVERHEAT_TRIM",
+            321716.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-05-20",
+            "DIP_RELOAD",
+            321805.0,
+            "above_ma60"
+          ],
+          [
+            "2026-05-27",
+            "OVERHEAT_TRIM",
+            317701.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-06-03",
+            "DIP_RELOAD",
+            327738.0,
+            "above_ma60"
+          ],
+          [
+            "2026-06-10",
+            "OVERHEAT_TRIM",
+            323026.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-07-16",
+            "DIP_RELOAD",
+            333603.0,
+            "above_ma60"
+          ],
+          [
+            "2026-08-18",
+            "OVERHEAT_TRIM",
+            331182.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-08-25",
+            "DIP_RELOAD",
+            331219.0,
+            "above_ma60"
+          ],
+          [
+            "2026-09-24",
+            "OVERHEAT_TRIM",
+            337026.0,
+            "below_ma60_cut"
+          ]
+        ]
+      }
+    },
+    "rolling_1y": {
+      "windows": 48,
+      "comp_positive_rate": 0.9791666666666666,
+      "fix_positive_rate": 0.9791666666666666,
+      "beat_roi_rate": 0.3541666666666667,
+      "beat_mdd_rate": 0.7708333333333334,
+      "beat_sharpe_rate": 0.5833333333333334,
+      "avg_roi_alpha": -0.003253328365782404,
+      "avg_mdd_reduction": 0.005792897807468081,
+      "avg_sharpe_gain": 0.05738911796174936
+    },
+    "rolling_2y": {
+      "windows": 36,
+      "comp_positive_rate": 0.9722222222222222,
+      "fix_positive_rate": 0.9722222222222222,
+      "beat_roi_rate": 0.6111111111111112,
+      "beat_mdd_rate": 0.9444444444444444,
+      "beat_sharpe_rate": 0.75,
+      "avg_roi_alpha": -0.005035783173641704,
+      "avg_mdd_reduction": 0.0034320366644991804,
+      "avg_sharpe_gain": 0.07006728116706709
+    },
+    "rolling_3y": {
+      "windows": 24,
+      "comp_positive_rate": 1.0,
+      "fix_positive_rate": 1.0,
+      "beat_roi_rate": 0.4166666666666667,
+      "beat_mdd_rate": 0.9583333333333334,
+      "beat_sharpe_rate": 1.0,
+      "avg_roi_alpha": -0.003932408480017691,
+      "avg_mdd_reduction": 0.0037240238379466586,
+      "avg_sharpe_gain": 0.05410373478912713
+    }
+  },
+  "512890": {
+    "horizons": {
+      "1M": {
+        "composite": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 1,
+          "total_invested": 10000.0,
+          "final_val": 10056.85,
+          "net_profit": 56.85,
+          "roi": 0.005685139392734184,
+          "xirr": null,
+          "twr_ret": 0.005836014794953437,
+          "twr_cagr": null,
+          "vol_ann": 0.10889532172767533,
+          "sharpe": 0.5172401595459416,
+          "sortino": null,
+          "mdd": -0.0228522066907495,
+          "mdd_period": "2026-11-20~2026-11-30",
+          "worst_roi": -0.007489069216203514,
+          "calmar": null,
+          "avg_weight": 0.9045647545305416,
+          "trade_count": 2,
+          "rebal_buys": 2,
+          "rebal_sells": 0,
+          "total_fees": 3.0,
+          "non_dca_events": 1,
+          "sample_events": [
+            [
+              "2026-11-06",
+              "DIP_RELOAD",
+              5002.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 1,
+          "total_invested": 10000.0,
+          "final_val": 10044.63,
+          "net_profit": 44.63,
+          "roi": 0.004462782622738581,
+          "xirr": null,
+          "twr_ret": 0.0047642118863044924,
+          "twr_cagr": null,
+          "vol_ann": 0.11862595608864702,
+          "sharpe": 0.37443909225295524,
+          "sortino": null,
+          "mdd": -0.022852206690749832,
+          "mdd_period": "2026-11-20~2026-11-30",
+          "worst_roi": -0.01297384528423795,
+          "calmar": null,
+          "avg_weight": 1.0,
+          "trade_count": 1,
+          "rebal_buys": 1,
+          "rebal_sells": 0,
+          "total_fees": 3.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 1,
+          "total_invested": 10000.0,
+          "final_val": 10056.85,
+          "net_profit": 56.85,
+          "roi": 0.005685139392734184,
+          "xirr": null,
+          "twr_ret": 0.005836014794953437,
+          "twr_cagr": null,
+          "vol_ann": 0.10889532172767533,
+          "sharpe": 0.5172401595459416,
+          "sortino": null,
+          "mdd": -0.0228522066907495,
+          "mdd_period": "2026-11-20~2026-11-30",
+          "worst_roi": -0.007489069216203514,
+          "calmar": null,
+          "avg_weight": 0.9045647545305416,
+          "trade_count": 2,
+          "rebal_buys": 2,
+          "rebal_sells": 0,
+          "total_fees": 3.0,
+          "non_dca_events": 1,
+          "sample_events": [
+            [
+              "2026-11-06",
+              "DIP_RELOAD",
+              5002.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 1,
+          "total_invested": 10000.0,
+          "final_val": 10044.63,
+          "net_profit": 44.63,
+          "roi": 0.004462782622738581,
+          "xirr": null,
+          "twr_ret": 0.0047642118863044924,
+          "twr_cagr": null,
+          "vol_ann": 0.11862595608864702,
+          "sharpe": 0.37443909225295524,
+          "sortino": null,
+          "mdd": -0.022852206690749832,
+          "mdd_period": "2026-11-20~2026-11-30",
+          "worst_roi": -0.01297384528423795,
+          "calmar": null,
+          "avg_weight": 1.0,
+          "trade_count": 1,
+          "rebal_buys": 1,
+          "rebal_sells": 0,
+          "total_fees": 3.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        }
+      },
+      "3M": {
+        "composite": {
+          "start_date": "2026-09-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 3,
+          "total_invested": 30000.0,
+          "final_val": 30710.18,
+          "net_profit": 710.18,
+          "roi": 0.02367277078815877,
+          "xirr": null,
+          "twr_ret": 0.03837083138586661,
+          "twr_cagr": null,
+          "vol_ann": 0.11623982092133997,
+          "sharpe": 1.2424189757193964,
+          "sortino": null,
+          "mdd": -0.03154574132492094,
+          "mdd_period": "2026-10-19~2026-10-23",
+          "worst_roi": -0.01583396366048051,
+          "calmar": null,
+          "avg_weight": 0.8954559029279083,
+          "trade_count": 5,
+          "rebal_buys": 5,
+          "rebal_sells": 0,
+          "total_fees": 9.0,
+          "non_dca_events": 2,
+          "sample_events": [
+            [
+              "2026-09-16",
+              "DIP_RELOAD",
+              5005.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-06",
+              "DIP_RELOAD",
+              5002.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2026-09-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 3,
+          "total_invested": 30000.0,
+          "final_val": 30607.11,
+          "net_profit": 607.11,
+          "roi": 0.020237110564144123,
+          "xirr": null,
+          "twr_ret": 0.02902718901612178,
+          "twr_cagr": null,
+          "vol_ann": 0.12399641311327145,
+          "sharpe": 0.8665023235533778,
+          "sortino": null,
+          "mdd": -0.03154574132492083,
+          "mdd_period": "2026-10-19~2026-10-23",
+          "worst_roi": -0.0244469435023571,
+          "calmar": null,
+          "avg_weight": 1.0,
+          "trade_count": 3,
+          "rebal_buys": 3,
+          "rebal_sells": 0,
+          "total_fees": 9.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2026-09-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 3,
+          "total_invested": 30000.0,
+          "final_val": 30710.18,
+          "net_profit": 710.18,
+          "roi": 0.02367277078815877,
+          "xirr": null,
+          "twr_ret": 0.03837083138586661,
+          "twr_cagr": null,
+          "vol_ann": 0.11623982092133997,
+          "sharpe": 1.2424189757193964,
+          "sortino": null,
+          "mdd": -0.03154574132492094,
+          "mdd_period": "2026-10-19~2026-10-23",
+          "worst_roi": -0.01583396366048051,
+          "calmar": null,
+          "avg_weight": 0.8954559029279083,
+          "trade_count": 5,
+          "rebal_buys": 5,
+          "rebal_sells": 0,
+          "total_fees": 9.0,
+          "non_dca_events": 2,
+          "sample_events": [
+            [
+              "2026-09-16",
+              "DIP_RELOAD",
+              5005.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-11-06",
+              "DIP_RELOAD",
+              5002.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2026-09-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 3,
+          "total_invested": 30000.0,
+          "final_val": 30607.11,
+          "net_profit": 607.11,
+          "roi": 0.020237110564144123,
+          "xirr": null,
+          "twr_ret": 0.02902718901612178,
+          "twr_cagr": null,
+          "vol_ann": 0.12399641311327145,
+          "sharpe": 0.8665023235533778,
+          "sortino": null,
+          "mdd": -0.03154574132492083,
+          "mdd_period": "2026-10-19~2026-10-23",
+          "worst_roi": -0.0244469435023571,
+          "calmar": null,
+          "avg_weight": 1.0,
+          "trade_count": 3,
+          "rebal_buys": 3,
+          "rebal_sells": 0,
+          "total_fees": 9.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        }
+      },
+      "6M": {
+        "composite": {
+          "start_date": "2026-06-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 6,
+          "total_invested": 60000.0,
+          "final_val": 63750.97,
+          "net_profit": 3750.97,
+          "roi": 0.06251620711612915,
+          "xirr": 0.23526463432247055,
+          "twr_ret": 0.09181328159744373,
+          "twr_cagr": 0.19277562142884008,
+          "vol_ann": 0.12138636135755144,
+          "sharpe": 1.3254529400204813,
+          "sortino": 2.283707347823052,
+          "mdd": -0.06926858744617315,
+          "mdd_period": "2026-06-01~2026-06-30",
+          "worst_roi": -0.06940819715805624,
+          "calmar": 2.783016494722678,
+          "avg_weight": 0.8618632327420283,
+          "trade_count": 11,
+          "rebal_buys": 8,
+          "rebal_sells": 3,
+          "total_fees": 24.82,
+          "non_dca_events": 6,
+          "sample_events": [
+            [
+              "2026-06-22",
+              "DIP_RELOAD",
+              5006.0,
+              "deep_dip_reload"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              5138.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-23",
+              "OVERHEAT_TRIM",
+              3252.0,
+              "extreme_overheat_trim"
+            ],
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              18399.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-09-02",
+              "OVERHEAT_TRIM",
+              5464.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-09-16",
+              "DIP_RELOAD",
+              10471.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2026-06-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 6,
+          "total_invested": 60000.0,
+          "final_val": 63011.59,
+          "net_profit": 3011.59,
+          "roi": 0.05019315565065985,
+          "xirr": 0.18636831564641632,
+          "twr_ret": 0.05189757958357921,
+          "twr_cagr": 0.1068730876221009,
+          "vol_ann": 0.1416609001973455,
+          "sharpe": 0.6347858178372408,
+          "sortino": 0.905854168920282,
+          "mdd": -0.09776725304465561,
+          "mdd_period": "2026-06-01~2026-06-30",
+          "worst_roi": -0.09803792286874213,
+          "calmar": 1.093137878930547,
+          "avg_weight": 1.0,
+          "trade_count": 6,
+          "rebal_buys": 6,
+          "rebal_sells": 0,
+          "total_fees": 18.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2026-06-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 6,
+          "total_invested": 60000.0,
+          "final_val": 63767.59,
+          "net_profit": 3767.59,
+          "roi": 0.06279320445955627,
+          "xirr": 0.23637820217862787,
+          "twr_ret": 0.09862946089263169,
+          "twr_cagr": 0.20776670624156868,
+          "vol_ann": 0.1293364097234115,
+          "sharpe": 1.346714861445477,
+          "sortino": 2.3362337398015938,
+          "mdd": -0.06926858744617315,
+          "mdd_period": "2026-06-01~2026-06-30",
+          "worst_roi": -0.06940819715805624,
+          "calmar": 2.999436164379978,
+          "avg_weight": 0.9114365952918595,
+          "trade_count": 8,
+          "rebal_buys": 8,
+          "rebal_sells": 0,
+          "total_fees": 16.5,
+          "non_dca_events": 3,
+          "sample_events": [
+            [
+              "2026-06-22",
+              "DIP_RELOAD",
+              5006.0,
+              "deep_dip_reload"
+            ],
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              10002.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-09-16",
+              "DIP_RELOAD",
+              5005.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2026-06-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 6,
+          "total_invested": 60000.0,
+          "final_val": 62573.1,
+          "net_profit": 2573.1,
+          "roi": 0.042884949344083045,
+          "xirr": 0.15796215941963962,
+          "twr_ret": 0.05710004263907065,
+          "twr_cagr": 0.11788676175212642,
+          "vol_ann": 0.11809624017616142,
+          "sharpe": 0.8182183193697805,
+          "sortino": 1.302109109234579,
+          "mdd": -0.04805248018766617,
+          "mdd_period": "2026-06-01~2026-06-30",
+          "worst_roi": -0.04819527231563803,
+          "calmar": 2.453291927736644,
+          "avg_weight": 0.8460465238005671,
+          "trade_count": 6,
+          "rebal_buys": 6,
+          "rebal_sells": 0,
+          "total_fees": 18.01,
+          "non_dca_events": 1,
+          "sample_events": [
+            [
+              "2026-07-16",
+              "DIP_RELOAD",
+              15022.0,
+              "above_ma60"
+            ]
+          ]
+        }
+      },
+      "1Y": {
+        "composite": {
+          "start_date": "2025-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 12,
+          "total_invested": 120000.0,
+          "final_val": 127047.36,
+          "net_profit": 7047.36,
+          "roi": 0.05872795965193944,
+          "xirr": 0.11174237678580144,
+          "twr_ret": 0.03972145562133078,
+          "twr_cagr": 0.03986054497160185,
+          "vol_ann": 0.11378947613794427,
+          "sharpe": 0.22603821350536402,
+          "sortino": 0.25944161553652684,
+          "mdd": -0.10918656938712701,
+          "mdd_period": "2025-12-01~2026-06-30",
+          "worst_roi": -0.09048908915462239,
+          "calmar": 0.3650682056899699,
+          "avg_weight": 0.9205866504794317,
+          "trade_count": 18,
+          "rebal_buys": 15,
+          "rebal_sells": 3,
+          "total_fees": 66.22,
+          "non_dca_events": 7,
+          "sample_events": [
+            [
+              "2026-01-19",
+              "DIP_RELOAD",
+              5004.0,
+              "deep_dip_reload"
+            ],
+            [
+              "2026-03-24",
+              "DIP_RELOAD",
+              10019.0,
+              "deep_dip_reload"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              19669.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-23",
+              "OVERHEAT_TRIM",
+              12449.0,
+              "extreme_overheat_trim"
+            ],
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              42145.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-09-02",
+              "OVERHEAT_TRIM",
+              20710.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-09-16",
+              "DIP_RELOAD",
+              25725.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2025-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 12,
+          "total_invested": 120000.0,
+          "final_val": 126118.57,
+          "net_profit": 6118.57,
+          "roi": 0.05098804303071569,
+          "xirr": 0.09680932729417577,
+          "twr_ret": 0.027015769461743,
+          "twr_cagr": 0.02710978974312117,
+          "vol_ann": 0.1264791327163773,
+          "sharpe": 0.11738398294822719,
+          "sortino": 0.08122541593684805,
+          "mdd": -0.11935397393839398,
+          "mdd_period": "2025-12-01~2026-06-30",
+          "worst_roi": -0.09822348841601314,
+          "calmar": 0.2271377219254905,
+          "avg_weight": 1.0,
+          "trade_count": 12,
+          "rebal_buys": 12,
+          "rebal_sells": 0,
+          "total_fees": 36.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2025-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 12,
+          "total_invested": 120000.0,
+          "final_val": 127022.94,
+          "net_profit": 7022.94,
+          "roi": 0.058524461667985195,
+          "xirr": 0.11134897138745714,
+          "twr_ret": 0.04167599260926158,
+          "twr_cagr": 0.04182206266306032,
+          "vol_ann": 0.11882180593994071,
+          "sharpe": 0.23729530665615925,
+          "sortino": 0.27279846316412415,
+          "mdd": -0.10918656938712701,
+          "mdd_period": "2025-12-01~2026-06-30",
+          "worst_roi": -0.09048908915462239,
+          "calmar": 0.383033031423287,
+          "avg_weight": 0.9479031264975667,
+          "trade_count": 14,
+          "rebal_buys": 14,
+          "rebal_sells": 0,
+          "total_fees": 34.51,
+          "non_dca_events": 3,
+          "sample_events": [
+            [
+              "2026-01-19",
+              "DIP_RELOAD",
+              5004.0,
+              "deep_dip_reload"
+            ],
+            [
+              "2026-03-24",
+              "DIP_RELOAD",
+              10019.0,
+              "deep_dip_reload"
+            ],
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              10002.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2025-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 12,
+          "total_invested": 120000.0,
+          "final_val": 126088.92,
+          "net_profit": 6088.92,
+          "roi": 0.05074098936826221,
+          "xirr": 0.09633368625462141,
+          "twr_ret": 0.028567999317969273,
+          "twr_cagr": 0.028667496689495975,
+          "vol_ann": 0.10223379108902561,
+          "sharpe": 0.13310981302484695,
+          "sortino": 0.12278223793449047,
+          "mdd": -0.07965788199329382,
+          "mdd_period": "2025-12-01~2026-06-30",
+          "worst_roi": -0.05405199974068631,
+          "calmar": 0.35988273818163297,
+          "avg_weight": 0.7522736484492177,
+          "trade_count": 15,
+          "rebal_buys": 11,
+          "rebal_sells": 4,
+          "total_fees": 77.38,
+          "non_dca_events": 8,
+          "sample_events": [
+            [
+              "2025-12-09",
+              "OVERHEAT_TRIM",
+              4880.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-02-06",
+              "DIP_RELOAD",
+              24919.0,
+              "above_ma60"
+            ],
+            [
+              "2026-02-24",
+              "OVERHEAT_TRIM",
+              14826.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-03-03",
+              "DIP_RELOAD",
+              24829.0,
+              "above_ma60"
+            ],
+            [
+              "2026-03-24",
+              "OVERHEAT_TRIM",
+              19725.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-03-31",
+              "DIP_RELOAD",
+              19727.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-07",
+              "OVERHEAT_TRIM",
+              29440.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-16",
+              "DIP_RELOAD",
+              49585.0,
+              "above_ma60"
+            ]
+          ]
+        }
+      },
+      "2Y": {
+        "composite": {
+          "start_date": "2024-12-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 24,
+          "total_invested": 240000.0,
+          "final_val": 258320.05,
+          "net_profit": 18320.05,
+          "roi": 0.07633352842338348,
+          "xirr": 0.07291256978277119,
+          "twr_ret": 0.1462371994015379,
+          "twr_cagr": 0.07087560589506348,
+          "vol_ann": 0.1182048089237039,
+          "sharpe": 0.47101823443842616,
+          "sortino": 0.5900290077705428,
+          "mdd": -0.13544156301308163,
+          "mdd_period": "2025-11-12~2026-06-30",
+          "worst_roi": -0.07210413721609554,
+          "calmar": 0.523292882320163,
+          "avg_weight": 0.9621450121720928,
+          "trade_count": 35,
+          "rebal_buys": 28,
+          "rebal_sells": 7,
+          "total_fees": 209.09,
+          "non_dca_events": 12,
+          "sample_events": [
+            [
+              "2025-06-27",
+              "OVERHEAT_TRIM",
+              13787.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-07-08",
+              "OVERHEAT_TRIM",
+              21730.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-07-18",
+              "DIP_RELOAD",
+              21737.0,
+              "pullback_reload"
+            ],
+            [
+              "2025-10-24",
+              "OVERHEAT_TRIM",
+              29104.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-11-13",
+              "OVERHEAT_TRIM",
+              32629.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-11-20",
+              "DIP_RELOAD",
+              32632.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-03-24",
+              "DIP_RELOAD",
+              15040.0,
+              "deep_dip_reload"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              49804.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-23",
+              "OVERHEAT_TRIM",
+              31523.0,
+              "extreme_overheat_trim"
+            ],
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              91393.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-09-02",
+              "OVERHEAT_TRIM",
+              52328.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-09-16",
+              "DIP_RELOAD",
+              57360.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2024-12-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 24,
+          "total_invested": 240000.0,
+          "final_val": 257622.03,
+          "net_profit": 17622.03,
+          "roi": 0.0734251092323388,
+          "xirr": 0.0701682373624706,
+          "twr_ret": 0.14493538162256447,
+          "twr_cagr": 0.07026523121450179,
+          "vol_ann": 0.12332296571670606,
+          "sharpe": 0.4518438054017662,
+          "sortino": 0.5588427519971372,
+          "mdd": -0.13992729705783968,
+          "mdd_period": "2025-11-12~2026-06-30",
+          "worst_roi": -0.07437481997559048,
+          "calmar": 0.5021552812919504,
+          "avg_weight": 1.0,
+          "trade_count": 24,
+          "rebal_buys": 24,
+          "rebal_sells": 0,
+          "total_fees": 72.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2024-12-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 24,
+          "total_invested": 240000.0,
+          "final_val": 257882.26,
+          "net_profit": 17882.26,
+          "roi": 0.07450942450995646,
+          "xirr": 0.07119168264148856,
+          "twr_ret": 0.1452424796141656,
+          "twr_cagr": 0.07040924936956627,
+          "vol_ann": 0.12127087397841665,
+          "sharpe": 0.4585230814795597,
+          "sortino": 0.5708409334090743,
+          "mdd": -0.13798804876780102,
+          "mdd_period": "2025-11-12~2026-06-30",
+          "worst_roi": -0.07273761042530114,
+          "calmar": 0.5102561417333122,
+          "avg_weight": 0.984014739767395,
+          "trade_count": 24,
+          "rebal_buys": 24,
+          "rebal_sells": 0,
+          "total_fees": 70.53,
+          "non_dca_events": 1,
+          "sample_events": [
+            [
+              "2026-03-24",
+              "DIP_RELOAD",
+              15040.0,
+              "deep_dip_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2024-12-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 24,
+          "total_invested": 240000.0,
+          "final_val": 255991.49,
+          "net_profit": 15991.49,
+          "roi": 0.06663118815846869,
+          "xirr": 0.06374743189132133,
+          "twr_ret": 0.11252191233562758,
+          "twr_cagr": 0.05495467289212219,
+          "vol_ann": 0.10451890304707857,
+          "sharpe": 0.3744014731863035,
+          "sortino": 0.44935759064085523,
+          "mdd": -0.1038198960449731,
+          "mdd_period": "2025-11-12~2026-06-30",
+          "worst_roi": -0.04461645140875159,
+          "calmar": 0.529326988232744,
+          "avg_weight": 0.8034250075986743,
+          "trade_count": 34,
+          "rebal_buys": 24,
+          "rebal_sells": 10,
+          "total_fees": 348.63,
+          "non_dca_events": 19,
+          "sample_events": [
+            [
+              "2025-08-01",
+              "OVERHEAT_TRIM",
+              36697.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2025-08-08",
+              "DIP_RELOAD",
+              46705.0,
+              "above_ma60"
+            ],
+            [
+              "2025-08-28",
+              "OVERHEAT_TRIM",
+              46873.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2025-10-17",
+              "DIP_RELOAD",
+              67003.0,
+              "above_ma60"
+            ],
+            [
+              "2025-12-09",
+              "OVERHEAT_TRIM",
+              66311.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-02-06",
+              "DIP_RELOAD",
+              86538.0,
+              "above_ma60"
+            ],
+            [
+              "2026-02-24",
+              "OVERHEAT_TRIM",
+              75951.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-03-03",
+              "DIP_RELOAD",
+              85961.0,
+              "above_ma60"
+            ],
+            [
+              "2026-03-24",
+              "OVERHEAT_TRIM",
+              80684.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-03-31",
+              "DIP_RELOAD",
+              80693.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-07",
+              "OVERHEAT_TRIM",
+              89843.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-16",
+              "DIP_RELOAD",
+              110214.0,
+              "above_ma60"
+            ]
+          ]
+        }
+      },
+      "3Y": {
+        "composite": {
+          "start_date": "2023-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 36,
+          "total_invested": 360000.0,
+          "final_val": 404338.02,
+          "net_profit": 44338.02,
+          "roi": 0.12316117904751156,
+          "xirr": 0.0771998885442155,
+          "twr_ret": 0.3327865333590818,
+          "twr_cagr": 0.10056411845461022,
+          "vol_ann": 0.12686488144149527,
+          "sharpe": 0.6638729650780069,
+          "sortino": 0.9049493307420163,
+          "mdd": -0.1367667047092449,
+          "mdd_period": "2025-11-12~2026-06-30",
+          "worst_roi": -0.05500085538634869,
+          "calmar": 0.7352967863662542,
+          "avg_weight": 0.9130670622006354,
+          "trade_count": 56,
+          "rebal_buys": 43,
+          "rebal_sells": 13,
+          "total_fees": 456.64,
+          "non_dca_events": 23,
+          "sample_events": [
+            [
+              "2024-11-13",
+              "DIP_RELOAD",
+              32142.0,
+              "pullback_reload"
+            ],
+            [
+              "2025-06-27",
+              "OVERHEAT_TRIM",
+              48703.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-07-08",
+              "OVERHEAT_TRIM",
+              57386.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-07-18",
+              "DIP_RELOAD",
+              57406.0,
+              "pullback_reload"
+            ],
+            [
+              "2025-10-24",
+              "OVERHEAT_TRIM",
+              64260.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-11-13",
+              "OVERHEAT_TRIM",
+              68936.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-11-20",
+              "DIP_RELOAD",
+              68943.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              83325.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-23",
+              "OVERHEAT_TRIM",
+              52740.0,
+              "extreme_overheat_trim"
+            ],
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              146173.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-09-02",
+              "OVERHEAT_TRIM",
+              87498.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-09-16",
+              "DIP_RELOAD",
+              92548.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2023-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 36,
+          "total_invested": 360000.0,
+          "final_val": 404347.43,
+          "net_profit": 44347.43,
+          "roi": 0.12318729900346947,
+          "xirr": 0.07721564651702159,
+          "twr_ret": 0.34324665040146396,
+          "twr_cagr": 0.10343777647900021,
+          "vol_ann": 0.14678075598327187,
+          "sharpe": 0.6102488246232047,
+          "sortino": 0.809804714727449,
+          "mdd": -0.139875750860328,
+          "mdd_period": "2025-11-12~2026-06-30",
+          "worst_roi": -0.056832043736944615,
+          "calmar": 0.7394975601045196,
+          "avg_weight": 1.0,
+          "trade_count": 36,
+          "rebal_buys": 36,
+          "rebal_sells": 0,
+          "total_fees": 108.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2023-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 36,
+          "total_invested": 360000.0,
+          "final_val": 405376.17,
+          "net_profit": 45376.17,
+          "roi": 0.12604492669246548,
+          "xirr": 0.07893815714634123,
+          "twr_ret": 0.35199622471297487,
+          "twr_cagr": 0.10583007213134166,
+          "vol_ann": 0.14154891419069876,
+          "sharpe": 0.6427741526928004,
+          "sortino": 0.870320742084954,
+          "mdd": -0.13931188415927842,
+          "mdd_period": "2025-11-12~2026-06-30",
+          "worst_roi": -0.055037965559096014,
+          "calmar": 0.7596629158381331,
+          "avg_weight": 0.9588687473368777,
+          "trade_count": 37,
+          "rebal_buys": 37,
+          "rebal_sells": 0,
+          "total_fees": 106.55,
+          "non_dca_events": 4,
+          "sample_events": [
+            [
+              "2024-01-19",
+              "DIP_RELOAD",
+              10020.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-03-13",
+              "DIP_RELOAD",
+              15016.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-09-04",
+              "DIP_RELOAD",
+              10011.0,
+              "deep_dip_reload"
+            ],
+            [
+              "2024-10-30",
+              "DIP_RELOAD",
+              10013.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2023-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 36,
+          "total_invested": 360000.0,
+          "final_val": 396240.86,
+          "net_profit": 36240.86,
+          "roi": 0.10066906568204304,
+          "xirr": 0.06353877810489053,
+          "twr_ret": 0.23208881090386835,
+          "twr_cagr": 0.07209852634618685,
+          "vol_ann": 0.12713701980293293,
+          "sharpe": 0.45600814714990023,
+          "sortino": 0.5657282253843305,
+          "mdd": -0.1044175855461087,
+          "mdd_period": "2025-11-12~2026-06-30",
+          "worst_roi": -0.04040253889063783,
+          "calmar": 0.6904826037597814,
+          "avg_weight": 0.8085116816857462,
+          "trade_count": 51,
+          "rebal_buys": 37,
+          "rebal_sells": 14,
+          "total_fees": 852.81,
+          "non_dca_events": 28,
+          "sample_events": [
+            [
+              "2025-08-01",
+              "OVERHEAT_TRIM",
+              103240.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2025-08-08",
+              "DIP_RELOAD",
+              113256.0,
+              "above_ma60"
+            ],
+            [
+              "2025-08-28",
+              "OVERHEAT_TRIM",
+              113665.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2025-10-17",
+              "DIP_RELOAD",
+              133940.0,
+              "above_ma60"
+            ],
+            [
+              "2025-12-09",
+              "OVERHEAT_TRIM",
+              132634.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-02-06",
+              "DIP_RELOAD",
+              153066.0,
+              "above_ma60"
+            ],
+            [
+              "2026-02-24",
+              "OVERHEAT_TRIM",
+              141945.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-03-03",
+              "DIP_RELOAD",
+              151962.0,
+              "above_ma60"
+            ],
+            [
+              "2026-03-24",
+              "OVERHEAT_TRIM",
+              146499.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-03-31",
+              "DIP_RELOAD",
+              146516.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-07",
+              "OVERHEAT_TRIM",
+              155056.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-16",
+              "DIP_RELOAD",
+              175671.0,
+              "above_ma60"
+            ]
+          ]
+        }
+      },
+      "4Y": {
+        "composite": {
+          "start_date": "2022-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 48,
+          "total_invested": 480000.0,
+          "final_val": 567227.21,
+          "net_profit": 87227.21,
+          "roi": 0.18172336217641027,
+          "xirr": 0.08326092565626586,
+          "twr_ret": 0.4487981334624427,
+          "twr_cagr": 0.09718418577458898,
+          "vol_ann": 0.12535004979594114,
+          "sharpe": 0.6442009229698766,
+          "sortino": 0.8852331229235183,
+          "mdd": -0.13690775350821327,
+          "mdd_period": "2025-11-12~2026-06-30",
+          "worst_roi": -0.052521242487560627,
+          "calmar": 0.7098515846201419,
+          "avg_weight": 0.9332543003569209,
+          "trade_count": 75,
+          "rebal_buys": 57,
+          "rebal_sells": 18,
+          "total_fees": 827.68,
+          "non_dca_events": 32,
+          "sample_events": [
+            [
+              "2024-11-13",
+              "DIP_RELOAD",
+              67944.0,
+              "pullback_reload"
+            ],
+            [
+              "2025-06-27",
+              "OVERHEAT_TRIM",
+              87596.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-07-08",
+              "OVERHEAT_TRIM",
+              97102.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-07-18",
+              "DIP_RELOAD",
+              97137.0,
+              "pullback_reload"
+            ],
+            [
+              "2025-10-24",
+              "OVERHEAT_TRIM",
+              103418.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-11-13",
+              "OVERHEAT_TRIM",
+              109377.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-11-20",
+              "DIP_RELOAD",
+              109389.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              120719.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-23",
+              "OVERHEAT_TRIM",
+              76407.0,
+              "extreme_overheat_trim"
+            ],
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              207281.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-09-02",
+              "OVERHEAT_TRIM",
+              126731.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-09-16",
+              "DIP_RELOAD",
+              131802.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2022-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 48,
+          "total_invested": 480000.0,
+          "final_val": 568911.47,
+          "net_profit": 88911.47,
+          "roi": 0.18523221897166375,
+          "xirr": 0.08476138061918041,
+          "twr_ret": 0.4478005589948606,
+          "twr_cagr": 0.09699514020736144,
+          "vol_ann": 0.14214303831463673,
+          "sharpe": 0.5827053049167642,
+          "sortino": 0.7793259107596107,
+          "mdd": -0.1398554293457479,
+          "mdd_period": "2025-11-12~2026-06-30",
+          "worst_roi": -0.05991406941532751,
+          "calmar": 0.6935386109864345,
+          "avg_weight": 1.0,
+          "trade_count": 48,
+          "rebal_buys": 48,
+          "rebal_sells": 0,
+          "total_fees": 144.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2022-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 48,
+          "total_invested": 480000.0,
+          "final_val": 569800.28,
+          "net_profit": 89800.28,
+          "roi": 0.18708392143239982,
+          "xirr": 0.08555173184649564,
+          "twr_ret": 0.46955793822128844,
+          "twr_cagr": 0.1010963072108142,
+          "vol_ann": 0.13836462801817165,
+          "sharpe": 0.6217856082804056,
+          "sortino": 0.8457420131914288,
+          "mdd": -0.13945273675650494,
+          "mdd_period": "2025-11-12~2026-06-30",
+          "worst_roi": -0.052521242487560627,
+          "calmar": 0.7249503277037583,
+          "avg_weight": 0.9825687602985471,
+          "trade_count": 49,
+          "rebal_buys": 49,
+          "rebal_sells": 0,
+          "total_fees": 142.57,
+          "non_dca_events": 6,
+          "sample_events": [
+            [
+              "2022-12-13",
+              "DIP_RELOAD",
+              4003.0,
+              "pullback_reload"
+            ],
+            [
+              "2023-03-13",
+              "DIP_RELOAD",
+              5003.0,
+              "pullback_reload"
+            ],
+            [
+              "2023-05-17",
+              "DIP_RELOAD",
+              10007.0,
+              "pullback_reload"
+            ],
+            [
+              "2023-08-10",
+              "DIP_RELOAD",
+              10006.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-01-19",
+              "DIP_RELOAD",
+              15043.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-03-13",
+              "DIP_RELOAD",
+              15016.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2022-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 48,
+          "total_invested": 480000.0,
+          "final_val": 543095.28,
+          "net_profit": 63095.28,
+          "roi": 0.13144849712282847,
+          "xirr": 0.06134906942805537,
+          "twr_ret": 0.2650325833781424,
+          "twr_cagr": 0.060578725245612475,
+          "vol_ann": 0.123933093065924,
+          "sharpe": 0.37600529202950084,
+          "sortino": 0.4577861947249092,
+          "mdd": -0.1625260457814468,
+          "mdd_period": "2023-05-08~2024-01-22",
+          "worst_roi": -0.050554869872387775,
+          "calmar": 0.3727324131608686,
+          "avg_weight": 0.8115561191962845,
+          "trade_count": 73,
+          "rebal_buys": 51,
+          "rebal_sells": 22,
+          "total_fees": 1610.09,
+          "non_dca_events": 43,
+          "sample_events": [
+            [
+              "2025-08-01",
+              "OVERHEAT_TRIM",
+              172918.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2025-08-08",
+              "DIP_RELOAD",
+              182941.0,
+              "above_ma60"
+            ],
+            [
+              "2025-08-28",
+              "OVERHEAT_TRIM",
+              183603.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2025-10-17",
+              "DIP_RELOAD",
+              204030.0,
+              "above_ma60"
+            ],
+            [
+              "2025-12-09",
+              "OVERHEAT_TRIM",
+              202081.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-02-06",
+              "DIP_RELOAD",
+              222726.0,
+              "above_ma60"
+            ],
+            [
+              "2026-02-24",
+              "OVERHEAT_TRIM",
+              211047.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-03-03",
+              "DIP_RELOAD",
+              221071.0,
+              "above_ma60"
+            ],
+            [
+              "2026-03-24",
+              "OVERHEAT_TRIM",
+              215414.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-03-31",
+              "DIP_RELOAD",
+              215438.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-07",
+              "OVERHEAT_TRIM",
+              223341.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-16",
+              "DIP_RELOAD",
+              244212.0,
+              "above_ma60"
+            ]
+          ]
+        }
+      },
+      "5Y": {
+        "composite": {
+          "start_date": "2021-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 60,
+          "total_invested": 600000.0,
+          "final_val": 748991.48,
+          "net_profit": 148991.48,
+          "roi": 0.24831914053184168,
+          "xirr": 0.08825793495665354,
+          "twr_ret": 0.658002457962731,
+          "twr_cagr": 0.1064890340411706,
+          "vol_ann": 0.1373037283750181,
+          "sharpe": 0.6609728385276281,
+          "sortino": 0.8904732976080671,
+          "mdd": -0.13699559457939658,
+          "mdd_period": "2025-11-12~2026-06-30",
+          "worst_roi": -0.05668831953985265,
+          "calmar": 0.7773172149667504,
+          "avg_weight": 0.9287857617311135,
+          "trade_count": 101,
+          "rebal_buys": 72,
+          "rebal_sells": 29,
+          "total_fees": 1403.62,
+          "non_dca_events": 48,
+          "sample_events": [
+            [
+              "2024-11-13",
+              "DIP_RELOAD",
+              107895.0,
+              "pullback_reload"
+            ],
+            [
+              "2025-06-27",
+              "OVERHEAT_TRIM",
+              130995.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-07-08",
+              "OVERHEAT_TRIM",
+              141421.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-07-18",
+              "DIP_RELOAD",
+              141472.0,
+              "pullback_reload"
+            ],
+            [
+              "2025-10-24",
+              "OVERHEAT_TRIM",
+              147115.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-11-13",
+              "OVERHEAT_TRIM",
+              154505.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2025-11-20",
+              "DIP_RELOAD",
+              154522.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              162446.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-07-23",
+              "OVERHEAT_TRIM",
+              102818.0,
+              "extreme_overheat_trim"
+            ],
+            [
+              "2026-08-06",
+              "DIP_RELOAD",
+              275471.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-09-02",
+              "OVERHEAT_TRIM",
+              170511.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-09-16",
+              "DIP_RELOAD",
+              175604.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2021-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 60,
+          "total_invested": 600000.0,
+          "final_val": 750350.14,
+          "net_profit": 150350.14,
+          "roi": 0.250583570313589,
+          "xirr": 0.08898573440118546,
+          "twr_ret": 0.6355464764833587,
+          "twr_cagr": 0.10347334458429347,
+          "vol_ann": 0.1536714784708423,
+          "sharpe": 0.5883098671791094,
+          "sortino": 0.76881409688784,
+          "mdd": -0.13984471052089553,
+          "mdd_period": "2025-11-12~2026-06-30",
+          "worst_roi": -0.06846141052920962,
+          "calmar": 0.7399160411493185,
+          "avg_weight": 1.0,
+          "trade_count": 60,
+          "rebal_buys": 60,
+          "rebal_sells": 0,
+          "total_fees": 180.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2021-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 60,
+          "total_invested": 600000.0,
+          "final_val": 751157.38,
+          "net_profit": 151157.38,
+          "roi": 0.25192897171522755,
+          "xirr": 0.08941758430478391,
+          "twr_ret": 0.6519728304573802,
+          "twr_cagr": 0.10568251922089211,
+          "vol_ann": 0.15078041349481341,
+          "sharpe": 0.6099413165384586,
+          "sortino": 0.8055740332773076,
+          "mdd": -0.13953943227106136,
+          "mdd_period": "2025-11-12~2026-06-30",
+          "worst_roi": -0.06846141052920962,
+          "calmar": 0.7573666991535358,
+          "avg_weight": 0.9869037267714991,
+          "trade_count": 55,
+          "rebal_buys": 55,
+          "rebal_sells": 0,
+          "total_fees": 178.6,
+          "non_dca_events": 2,
+          "sample_events": [
+            [
+              "2022-04-21",
+              "DIP_RELOAD",
+              10010.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-03-13",
+              "DIP_RELOAD",
+              30099.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2021-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 60,
+          "total_invested": 600000.0,
+          "final_val": 697021.21,
+          "net_profit": 97021.21,
+          "roi": 0.16170201211470858,
+          "xirr": 0.05947088286117934,
+          "twr_ret": 0.3314890662116705,
+          "twr_cagr": 0.05897218593605302,
+          "vol_ann": 0.1311301970899484,
+          "sharpe": 0.3506210802014644,
+          "sortino": 0.4128871752700338,
+          "mdd": -0.1614435929602558,
+          "mdd_period": "2023-05-08~2024-01-22",
+          "worst_roi": -0.055293035142468194,
+          "calmar": 0.3652804354432994,
+          "avg_weight": 0.8049655333043804,
+          "trade_count": 98,
+          "rebal_buys": 67,
+          "rebal_sells": 31,
+          "total_fees": 2718.1,
+          "non_dca_events": 59,
+          "sample_events": [
+            [
+              "2025-08-01",
+              "OVERHEAT_TRIM",
+              245950.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2025-08-08",
+              "DIP_RELOAD",
+              255981.0,
+              "above_ma60"
+            ],
+            [
+              "2025-08-28",
+              "OVERHEAT_TRIM",
+              256909.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2025-10-17",
+              "DIP_RELOAD",
+              277495.0,
+              "above_ma60"
+            ],
+            [
+              "2025-12-09",
+              "OVERHEAT_TRIM",
+              274872.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-02-06",
+              "DIP_RELOAD",
+              295741.0,
+              "above_ma60"
+            ],
+            [
+              "2026-02-24",
+              "OVERHEAT_TRIM",
+              283476.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-03-03",
+              "DIP_RELOAD",
+              293508.0,
+              "above_ma60"
+            ],
+            [
+              "2026-03-24",
+              "OVERHEAT_TRIM",
+              287647.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-03-31",
+              "DIP_RELOAD",
+              287679.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-07",
+              "OVERHEAT_TRIM",
+              294914.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-16",
+              "DIP_RELOAD",
+              316052.0,
+              "above_ma60"
+            ]
+          ]
+        }
+      }
+    },
+    "ablation_5y": {
+      "composite": {
+        "start_date": "2021-12-01",
+        "end_date": "2026-11-30",
+        "months_contributed": 60,
+        "total_invested": 600000.0,
+        "final_val": 748991.48,
+        "net_profit": 148991.48,
+        "roi": 0.24831914053184168,
+        "xirr": 0.08825793495665354,
+        "twr_ret": 0.658002457962731,
+        "twr_cagr": 0.1064890340411706,
+        "vol_ann": 0.1373037283750181,
+        "sharpe": 0.6609728385276281,
+        "sortino": 0.8904732976080671,
+        "mdd": -0.13699559457939658,
+        "mdd_period": "2025-11-12~2026-06-30",
+        "worst_roi": -0.05668831953985265,
+        "calmar": 0.7773172149667504,
+        "avg_weight": 0.9287857617311135,
+        "trade_count": 101,
+        "rebal_buys": 72,
+        "rebal_sells": 29,
+        "total_fees": 1403.62,
+        "non_dca_events": 48,
+        "sample_events": [
+          [
+            "2024-11-13",
+            "DIP_RELOAD",
+            107895.0,
+            "pullback_reload"
+          ],
+          [
+            "2025-06-27",
+            "OVERHEAT_TRIM",
+            130995.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2025-07-08",
+            "OVERHEAT_TRIM",
+            141421.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2025-07-18",
+            "DIP_RELOAD",
+            141472.0,
+            "pullback_reload"
+          ],
+          [
+            "2025-10-24",
+            "OVERHEAT_TRIM",
+            147115.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2025-11-13",
+            "OVERHEAT_TRIM",
+            154505.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2025-11-20",
+            "DIP_RELOAD",
+            154522.0,
+            "pullback_reload"
+          ],
+          [
+            "2026-07-16",
+            "OVERHEAT_TRIM",
+            162446.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2026-07-23",
+            "OVERHEAT_TRIM",
+            102818.0,
+            "extreme_overheat_trim"
+          ],
+          [
+            "2026-08-06",
+            "DIP_RELOAD",
+            275471.0,
+            "pullback_reload"
+          ],
+          [
+            "2026-09-02",
+            "OVERHEAT_TRIM",
+            170511.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2026-09-16",
+            "DIP_RELOAD",
+            175604.0,
+            "pullback_reload"
+          ]
+        ]
+      },
+      "fixed_dca": {
+        "start_date": "2021-12-01",
+        "end_date": "2026-11-30",
+        "months_contributed": 60,
+        "total_invested": 600000.0,
+        "final_val": 750350.14,
+        "net_profit": 150350.14,
+        "roi": 0.250583570313589,
+        "xirr": 0.08898573440118546,
+        "twr_ret": 0.6355464764833587,
+        "twr_cagr": 0.10347334458429347,
+        "vol_ann": 0.1536714784708423,
+        "sharpe": 0.5883098671791094,
+        "sortino": 0.76881409688784,
+        "mdd": -0.13984471052089553,
+        "mdd_period": "2025-11-12~2026-06-30",
+        "worst_roi": -0.06846141052920962,
+        "calmar": 0.7399160411493185,
+        "avg_weight": 1.0,
+        "trade_count": 60,
+        "rebal_buys": 60,
+        "rebal_sells": 0,
+        "total_fees": 180.0,
+        "non_dca_events": 0,
+        "sample_events": []
+      },
+      "buy_only_smart_dca": {
+        "start_date": "2021-12-01",
+        "end_date": "2026-11-30",
+        "months_contributed": 60,
+        "total_invested": 600000.0,
+        "final_val": 751157.38,
+        "net_profit": 151157.38,
+        "roi": 0.25192897171522755,
+        "xirr": 0.08941758430478391,
+        "twr_ret": 0.6519728304573802,
+        "twr_cagr": 0.10568251922089211,
+        "vol_ann": 0.15078041349481341,
+        "sharpe": 0.6099413165384586,
+        "sortino": 0.8055740332773076,
+        "mdd": -0.13953943227106136,
+        "mdd_period": "2025-11-12~2026-06-30",
+        "worst_roi": -0.06846141052920962,
+        "calmar": 0.7573666991535358,
+        "avg_weight": 0.9869037267714991,
+        "trade_count": 55,
+        "rebal_buys": 55,
+        "rebal_sells": 0,
+        "total_fees": 178.6,
+        "non_dca_events": 2,
+        "sample_events": [
+          [
+            "2022-04-21",
+            "DIP_RELOAD",
+            10010.0,
+            "pullback_reload"
+          ],
+          [
+            "2024-03-13",
+            "DIP_RELOAD",
+            30099.0,
+            "pullback_reload"
+          ]
+        ]
+      },
+      "naive_trend_dca": {
+        "start_date": "2021-12-01",
+        "end_date": "2026-11-30",
+        "months_contributed": 60,
+        "total_invested": 600000.0,
+        "final_val": 697021.21,
+        "net_profit": 97021.21,
+        "roi": 0.16170201211470858,
+        "xirr": 0.05947088286117934,
+        "twr_ret": 0.3314890662116705,
+        "twr_cagr": 0.05897218593605302,
+        "vol_ann": 0.1311301970899484,
+        "sharpe": 0.3506210802014644,
+        "sortino": 0.4128871752700338,
+        "mdd": -0.1614435929602558,
+        "mdd_period": "2023-05-08~2024-01-22",
+        "worst_roi": -0.055293035142468194,
+        "calmar": 0.3652804354432994,
+        "avg_weight": 0.8049655333043804,
+        "trade_count": 98,
+        "rebal_buys": 67,
+        "rebal_sells": 31,
+        "total_fees": 2718.1,
+        "non_dca_events": 59,
+        "sample_events": [
+          [
+            "2025-08-01",
+            "OVERHEAT_TRIM",
+            245950.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2025-08-08",
+            "DIP_RELOAD",
+            255981.0,
+            "above_ma60"
+          ],
+          [
+            "2025-08-28",
+            "OVERHEAT_TRIM",
+            256909.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2025-10-17",
+            "DIP_RELOAD",
+            277495.0,
+            "above_ma60"
+          ],
+          [
+            "2025-12-09",
+            "OVERHEAT_TRIM",
+            274872.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-02-06",
+            "DIP_RELOAD",
+            295741.0,
+            "above_ma60"
+          ],
+          [
+            "2026-02-24",
+            "OVERHEAT_TRIM",
+            283476.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-03-03",
+            "DIP_RELOAD",
+            293508.0,
+            "above_ma60"
+          ],
+          [
+            "2026-03-24",
+            "OVERHEAT_TRIM",
+            287647.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-03-31",
+            "DIP_RELOAD",
+            287679.0,
+            "above_ma60"
+          ],
+          [
+            "2026-05-07",
+            "OVERHEAT_TRIM",
+            294914.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-07-16",
+            "DIP_RELOAD",
+            316052.0,
+            "above_ma60"
+          ]
+        ]
+      }
+    },
+    "rolling_1y": {
+      "windows": 48,
+      "comp_positive_rate": 0.9583333333333334,
+      "fix_positive_rate": 0.9375,
+      "beat_roi_rate": 0.625,
+      "beat_mdd_rate": 1.0,
+      "beat_sharpe_rate": 0.8333333333333334,
+      "avg_roi_alpha": 0.001001658819183596,
+      "avg_mdd_reduction": 0.011066168704884473,
+      "avg_sharpe_gain": 0.09503726575136263
+    },
+    "rolling_2y": {
+      "windows": 36,
+      "comp_positive_rate": 0.9722222222222222,
+      "fix_positive_rate": 0.9722222222222222,
+      "beat_roi_rate": 0.4444444444444444,
+      "beat_mdd_rate": 1.0,
+      "beat_sharpe_rate": 0.9722222222222222,
+      "avg_roi_alpha": -0.0013839759018148946,
+      "avg_mdd_reduction": 0.008820797009867647,
+      "avg_sharpe_gain": 0.08732128338475138
+    },
+    "rolling_3y": {
+      "windows": 24,
+      "comp_positive_rate": 1.0,
+      "fix_positive_rate": 1.0,
+      "beat_roi_rate": 0.0,
+      "beat_mdd_rate": 1.0,
+      "beat_sharpe_rate": 0.9583333333333334,
+      "avg_roi_alpha": -0.005063578032444903,
+      "avg_mdd_reduction": 0.006020339343206412,
+      "avg_sharpe_gain": 0.07077842764285501
+    }
+  },
+  "515080": {
+    "horizons": {
+      "1M": {
+        "composite": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 1,
+          "total_invested": 10000.0,
+          "final_val": 9786.84,
+          "net_profit": -213.16,
+          "roi": -0.021315665168112008,
+          "xirr": null,
+          "twr_ret": -0.021021971759639935,
+          "twr_cagr": null,
+          "vol_ann": 0.09811195466662218,
+          "sharpe": -2.7869854537462815,
+          "sortino": null,
+          "mdd": -0.03022829317650011,
+          "mdd_period": "2026-11-03~2026-11-25",
+          "worst_roi": -0.029291489900588608,
+          "calmar": null,
+          "avg_weight": 1.0,
+          "trade_count": 1,
+          "rebal_buys": 1,
+          "rebal_sells": 0,
+          "total_fees": 3.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "fixed_dca": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 1,
+          "total_invested": 10000.0,
+          "final_val": 9786.84,
+          "net_profit": -213.16,
+          "roi": -0.021315665168112008,
+          "xirr": null,
+          "twr_ret": -0.021021971759639935,
+          "twr_cagr": null,
+          "vol_ann": 0.09811195466662218,
+          "sharpe": -2.7869854537462815,
+          "sortino": null,
+          "mdd": -0.03022829317650011,
+          "mdd_period": "2026-11-03~2026-11-25",
+          "worst_roi": -0.029291489900588608,
+          "calmar": null,
+          "avg_weight": 1.0,
+          "trade_count": 1,
+          "rebal_buys": 1,
+          "rebal_sells": 0,
+          "total_fees": 3.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 1,
+          "total_invested": 10000.0,
+          "final_val": 9786.84,
+          "net_profit": -213.16,
+          "roi": -0.021315665168112008,
+          "xirr": null,
+          "twr_ret": -0.021021971759639935,
+          "twr_cagr": null,
+          "vol_ann": 0.09811195466662218,
+          "sharpe": -2.7869854537462815,
+          "sortino": null,
+          "mdd": -0.03022829317650011,
+          "mdd_period": "2026-11-03~2026-11-25",
+          "worst_roi": -0.029291489900588608,
+          "calmar": null,
+          "avg_weight": 1.0,
+          "trade_count": 1,
+          "rebal_buys": 1,
+          "rebal_sells": 0,
+          "total_fees": 3.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "naive_trend_dca": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 1,
+          "total_invested": 10000.0,
+          "final_val": 9735.9,
+          "net_profit": -264.1,
+          "roi": -0.026410138953910978,
+          "xirr": null,
+          "twr_ret": -0.02611797434621488,
+          "twr_cagr": null,
+          "vol_ann": 0.07162064566252581,
+          "sharpe": -4.731793523401569,
+          "sortino": null,
+          "mdd": -0.03144077379960175,
+          "mdd_period": "2026-11-03~2026-11-25",
+          "worst_roi": -0.03050514178473207,
+          "calmar": null,
+          "avg_weight": 0.7144828963722072,
+          "trade_count": 4,
+          "rebal_buys": 2,
+          "rebal_sells": 2,
+          "total_fees": 7.43,
+          "non_dca_events": 3,
+          "sample_events": [
+            [
+              "2026-11-06",
+              "OVERHEAT_TRIM",
+              4948.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-11-17",
+              "DIP_RELOAD",
+              4950.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-24",
+              "OVERHEAT_TRIM",
+              4858.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      },
+      "3M": {
+        "composite": {
+          "start_date": "2026-09-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 3,
+          "total_invested": 30000.0,
+          "final_val": 29309.54,
+          "net_profit": -690.46,
+          "roi": -0.02301533441380521,
+          "xirr": null,
+          "twr_ret": -0.035193995236138864,
+          "twr_cagr": null,
+          "vol_ann": 0.1275658885091074,
+          "sharpe": -1.2702929914755074,
+          "sortino": null,
+          "mdd": -0.05046466445112052,
+          "mdd_period": "2026-09-09~2026-10-23",
+          "worst_roi": -0.04565191141391911,
+          "calmar": null,
+          "avg_weight": 0.9785968876623354,
+          "trade_count": 4,
+          "rebal_buys": 4,
+          "rebal_sells": 0,
+          "total_fees": 9.0,
+          "non_dca_events": 1,
+          "sample_events": [
+            [
+              "2026-09-08",
+              "DIP_RELOAD",
+              2501.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2026-09-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 3,
+          "total_invested": 30000.0,
+          "final_val": 29281.55,
+          "net_profit": -718.45,
+          "roi": -0.023948246508310067,
+          "xirr": null,
+          "twr_ret": -0.03792078565133705,
+          "twr_cagr": null,
+          "vol_ann": 0.13146508821569836,
+          "sharpe": -1.3189691905908942,
+          "sortino": null,
+          "mdd": -0.05058193890635032,
+          "mdd_period": "2026-09-01~2026-10-23",
+          "worst_roi": -0.048420236488868285,
+          "calmar": null,
+          "avg_weight": 1.0,
+          "trade_count": 3,
+          "rebal_buys": 3,
+          "rebal_sells": 0,
+          "total_fees": 9.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2026-09-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 3,
+          "total_invested": 30000.0,
+          "final_val": 29326.33,
+          "net_profit": -673.67,
+          "roi": -0.022455587157102275,
+          "xirr": null,
+          "twr_ret": -0.03355811688291299,
+          "twr_cagr": null,
+          "vol_ann": 0.12574515179442067,
+          "sharpe": -1.234080573817916,
+          "sortino": null,
+          "mdd": -0.05046454060946648,
+          "mdd_period": "2026-09-09~2026-10-23",
+          "worst_roi": -0.043990916368949584,
+          "calmar": null,
+          "avg_weight": 0.9658251100740135,
+          "trade_count": 4,
+          "rebal_buys": 4,
+          "rebal_sells": 0,
+          "total_fees": 9.0,
+          "non_dca_events": 1,
+          "sample_events": [
+            [
+              "2026-09-08",
+              "DIP_RELOAD",
+              4002.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2026-09-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 3,
+          "total_invested": 30000.0,
+          "final_val": 28691.54,
+          "net_profit": -1308.46,
+          "roi": -0.04361542047068123,
+          "xirr": null,
+          "twr_ret": -0.06960569084505364,
+          "twr_cagr": null,
+          "vol_ann": 0.11688525620747946,
+          "sharpe": -2.6978487835134413,
+          "sortino": null,
+          "mdd": -0.07351900946330181,
+          "mdd_period": "2026-09-01~2026-11-25",
+          "worst_roi": -0.047683994905115434,
+          "calmar": null,
+          "avg_weight": 0.8224648431570168,
+          "trade_count": 9,
+          "rebal_buys": 5,
+          "rebal_sells": 4,
+          "total_fees": 30.65,
+          "non_dca_events": 6,
+          "sample_events": [
+            [
+              "2026-09-28",
+              "OVERHEAT_TRIM",
+              4766.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-10-22",
+              "OVERHEAT_TRIM",
+              9570.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-10-30",
+              "DIP_RELOAD",
+              9572.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-06",
+              "OVERHEAT_TRIM",
+              14582.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-11-17",
+              "DIP_RELOAD",
+              14586.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-24",
+              "OVERHEAT_TRIM",
+              14317.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      },
+      "6M": {
+        "composite": {
+          "start_date": "2026-06-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 6,
+          "total_invested": 60000.0,
+          "final_val": 60072.76,
+          "net_profit": 72.76,
+          "roi": 0.001212743332444477,
+          "xirr": 0.004264983711698281,
+          "twr_ret": -0.014591319393795987,
+          "twr_cagr": -0.029067756075984885,
+          "vol_ann": 0.13705320757536513,
+          "sharpe": -0.28976814127055245,
+          "sortino": -0.49457075811466134,
+          "mdd": -0.10579823585886439,
+          "mdd_period": "2026-06-01~2026-06-30",
+          "worst_roi": -0.10593236612348556,
+          "calmar": -0.2747470772079932,
+          "avg_weight": 0.8752492378891862,
+          "trade_count": 9,
+          "rebal_buys": 7,
+          "rebal_sells": 2,
+          "total_fees": 27.58,
+          "non_dca_events": 5,
+          "sample_events": [
+            [
+              "2026-06-09",
+              "DIP_RELOAD",
+              5002.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              8006.0,
+              "high_vol_top_trim"
+            ],
+            [
+              "2026-08-14",
+              "DIP_RELOAD",
+              18025.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-08-31",
+              "OVERHEAT_TRIM",
+              7947.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-09-08",
+              "DIP_RELOAD",
+              17953.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2026-06-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 6,
+          "total_invested": 60000.0,
+          "final_val": 59932.7,
+          "net_profit": -67.3,
+          "roi": -0.001121616260338465,
+          "xirr": -0.0039341752555856115,
+          "twr_ret": -0.017318182544097227,
+          "twr_cagr": -0.03445230436570912,
+          "vol_ann": 0.1529001564109141,
+          "sharpe": -0.28072026602869343,
+          "sortino": -0.503093055606295,
+          "mdd": -0.11316818700199971,
+          "mdd_period": "2026-06-01~2026-06-30",
+          "worst_roi": -0.11343423654589913,
+          "calmar": -0.30443453481410226,
+          "avg_weight": 1.0,
+          "trade_count": 6,
+          "rebal_buys": 6,
+          "rebal_sells": 0,
+          "total_fees": 18.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2026-06-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 6,
+          "total_invested": 60000.0,
+          "final_val": 60256.67,
+          "net_profit": 256.67,
+          "roi": 0.004277849541164835,
+          "xirr": 0.01509619547808825,
+          "twr_ret": -0.0022440854568012147,
+          "twr_cagr": -0.004498495695245297,
+          "vol_ann": 0.14859323595310006,
+          "sharpe": -0.09081405314335848,
+          "sortino": -0.23528631173476822,
+          "mdd": -0.10579823585886439,
+          "mdd_period": "2026-06-01~2026-06-30",
+          "worst_roi": -0.10593236612348556,
+          "calmar": -0.04251957188819597,
+          "avg_weight": 0.942472084528297,
+          "trade_count": 7,
+          "rebal_buys": 7,
+          "rebal_sells": 0,
+          "total_fees": 18.0,
+          "non_dca_events": 3,
+          "sample_events": [
+            [
+              "2026-06-09",
+              "DIP_RELOAD",
+              5002.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-08-14",
+              "DIP_RELOAD",
+              10007.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-09-08",
+              "DIP_RELOAD",
+              10004.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2026-06-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 6,
+          "total_invested": 60000.0,
+          "final_val": 57858.85,
+          "net_profit": -2141.15,
+          "roi": -0.035685900197666265,
+          "xirr": -0.12035814829905578,
+          "twr_ret": -0.049552008681143955,
+          "twr_cagr": -0.0969638765405727,
+          "vol_ann": 0.11065594743663383,
+          "sharpe": -1.032886962776744,
+          "sortino": -1.3625545248052824,
+          "mdd": -0.07342808306250781,
+          "mdd_period": "2026-09-01~2026-11-25",
+          "worst_roi": -0.06305635223327621,
+          "calmar": -1.3205285021267592,
+          "avg_weight": 0.7637090389222639,
+          "trade_count": 14,
+          "rebal_buys": 9,
+          "rebal_sells": 5,
+          "total_fees": 73.67,
+          "non_dca_events": 9,
+          "sample_events": [
+            [
+              "2026-06-02",
+              "DIP_RELOAD",
+              5000.0,
+              "above_ma60"
+            ],
+            [
+              "2026-06-09",
+              "OVERHEAT_TRIM",
+              4925.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-21",
+              "DIP_RELOAD",
+              14947.0,
+              "above_ma60"
+            ],
+            [
+              "2026-09-28",
+              "OVERHEAT_TRIM",
+              19710.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-10-22",
+              "OVERHEAT_TRIM",
+              24295.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-10-30",
+              "DIP_RELOAD",
+              24300.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-06",
+              "OVERHEAT_TRIM",
+              29406.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-11-17",
+              "DIP_RELOAD",
+              29414.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-24",
+              "OVERHEAT_TRIM",
+              28871.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      },
+      "1Y": {
+        "composite": {
+          "start_date": "2025-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 12,
+          "total_invested": 120000.0,
+          "final_val": 119915.32,
+          "net_profit": -84.68,
+          "roi": -0.000705646338350685,
+          "xirr": -0.0013203307933565582,
+          "twr_ret": 0.020274057727293515,
+          "twr_cagr": 0.02034438364488933,
+          "vol_ann": 0.1300854221022991,
+          "sharpe": 0.06661848720749095,
+          "sortino": 0.0037548046614891036,
+          "mdd": -0.13143463419067858,
+          "mdd_period": "2026-03-12~2026-06-30",
+          "worst_roi": -0.0919742620319981,
+          "calmar": 0.1547870831015115,
+          "avg_weight": 0.916775357496426,
+          "trade_count": 16,
+          "rebal_buys": 13,
+          "rebal_sells": 3,
+          "total_fees": 72.2,
+          "non_dca_events": 6,
+          "sample_events": [
+            [
+              "2026-03-03",
+              "OVERHEAT_TRIM",
+              5572.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-03-18",
+              "DIP_RELOAD",
+              10581.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              31268.0,
+              "high_vol_top_trim"
+            ],
+            [
+              "2026-08-14",
+              "DIP_RELOAD",
+              41320.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-08-31",
+              "OVERHEAT_TRIM",
+              23449.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-09-08",
+              "DIP_RELOAD",
+              33458.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2025-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 12,
+          "total_invested": 120000.0,
+          "final_val": 119751.59,
+          "net_profit": -248.41,
+          "roi": -0.002070051871343015,
+          "xirr": -0.003871727459659265,
+          "twr_ret": 0.01643438894389382,
+          "twr_cagr": 0.016491288543798666,
+          "vol_ann": 0.14417413190563674,
+          "sharpe": 0.04707793323565328,
+          "sortino": -0.03458956990747723,
+          "mdd": -0.14452249378888216,
+          "mdd_period": "2026-03-12~2026-06-30",
+          "worst_roi": -0.102480026063129,
+          "calmar": 0.11410880141529435,
+          "avg_weight": 1.0,
+          "trade_count": 12,
+          "rebal_buys": 12,
+          "rebal_sells": 0,
+          "total_fees": 36.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2025-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 12,
+          "total_invested": 120000.0,
+          "final_val": 120603.96,
+          "net_profit": 603.96,
+          "roi": 0.005032987045665793,
+          "xirr": 0.009432847176913131,
+          "twr_ret": 0.028784081809171802,
+          "twr_cagr": 0.028884342274712482,
+          "vol_ann": 0.1377267100106089,
+          "sharpe": 0.13108702700979405,
+          "sortino": 0.09290750461315926,
+          "mdd": -0.13420213336380027,
+          "mdd_period": "2026-03-12~2026-06-30",
+          "worst_roi": -0.09338970709921102,
+          "calmar": 0.21523012750037068,
+          "avg_weight": 0.9610636122170905,
+          "trade_count": 13,
+          "rebal_buys": 13,
+          "rebal_sells": 0,
+          "total_fees": 36.01,
+          "non_dca_events": 3,
+          "sample_events": [
+            [
+              "2026-03-18",
+              "DIP_RELOAD",
+              5005.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-08-14",
+              "DIP_RELOAD",
+              10007.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-09-08",
+              "DIP_RELOAD",
+              10004.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2025-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 12,
+          "total_invested": 120000.0,
+          "final_val": 115615.27,
+          "net_profit": -4384.73,
+          "roi": -0.03653942426530399,
+          "xirr": -0.06764841797679538,
+          "twr_ret": -0.042864736930658065,
+          "twr_cagr": -0.043008725511068824,
+          "vol_ann": 0.11415712050250983,
+          "sharpe": -0.5051024244118646,
+          "sortino": -0.7269221144715012,
+          "mdd": -0.09878263793132935,
+          "mdd_period": "2026-03-12~2026-06-30",
+          "worst_roi": -0.06502482735018256,
+          "calmar": -0.43538749735522514,
+          "avg_weight": 0.7755989338614925,
+          "trade_count": 30,
+          "rebal_buys": 19,
+          "rebal_sells": 11,
+          "total_fees": 233.45,
+          "non_dca_events": 21,
+          "sample_events": [
+            [
+              "2026-04-08",
+              "OVERHEAT_TRIM",
+              24902.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-04-17",
+              "DIP_RELOAD",
+              24909.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-14",
+              "OVERHEAT_TRIM",
+              29770.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-06-02",
+              "DIP_RELOAD",
+              39793.0,
+              "above_ma60"
+            ],
+            [
+              "2026-06-09",
+              "OVERHEAT_TRIM",
+              34406.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-21",
+              "DIP_RELOAD",
+              44489.0,
+              "above_ma60"
+            ],
+            [
+              "2026-09-28",
+              "OVERHEAT_TRIM",
+              49302.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-10-22",
+              "OVERHEAT_TRIM",
+              53454.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-10-30",
+              "DIP_RELOAD",
+              53465.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-06",
+              "OVERHEAT_TRIM",
+              58760.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-11-17",
+              "DIP_RELOAD",
+              58777.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-24",
+              "OVERHEAT_TRIM",
+              57691.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      },
+      "2Y": {
+        "composite": {
+          "start_date": "2024-12-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 24,
+          "total_invested": 240000.0,
+          "final_val": 249093.93,
+          "net_profit": 9093.93,
+          "roi": 0.03789139006625186,
+          "xirr": 0.036426184346971285,
+          "twr_ret": 0.10171222553922887,
+          "twr_cagr": 0.04979939177338988,
+          "vol_ann": 0.12720510190944978,
+          "sharpe": 0.2898258498595015,
+          "sortino": 0.3121955042407972,
+          "mdd": -0.13646842300393602,
+          "mdd_period": "2026-03-12~2026-06-30",
+          "worst_roi": -0.04872879153347798,
+          "calmar": 0.36491512598451853,
+          "avg_weight": 0.9599844693227626,
+          "trade_count": 31,
+          "rebal_buys": 26,
+          "rebal_sells": 5,
+          "total_fees": 211.01,
+          "non_dca_events": 9,
+          "sample_events": [
+            [
+              "2025-05-27",
+              "DIP_RELOAD",
+              5006.0,
+              "pullback_reload"
+            ],
+            [
+              "2025-07-11",
+              "OVERHEAT_TRIM",
+              21080.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-01-30",
+              "OVERHEAT_TRIM",
+              32457.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-03-03",
+              "OVERHEAT_TRIM",
+              39657.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-03-18",
+              "DIP_RELOAD",
+              44686.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              81481.0,
+              "high_vol_top_trim"
+            ],
+            [
+              "2026-08-14",
+              "DIP_RELOAD",
+              91605.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-08-31",
+              "OVERHEAT_TRIM",
+              56912.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-09-08",
+              "DIP_RELOAD",
+              66927.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2024-12-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 24,
+          "total_invested": 240000.0,
+          "final_val": 248491.75,
+          "net_profit": 8491.75,
+          "roi": 0.035382303372289314,
+          "xirr": 0.03402851428120925,
+          "twr_ret": 0.09556699453505568,
+          "twr_cagr": 0.04685740982011377,
+          "vol_ann": 0.1340989616994465,
+          "sharpe": 0.2606392521680301,
+          "sortino": 0.26847827076699005,
+          "mdd": -0.14443439401532743,
+          "mdd_period": "2026-03-12~2026-06-30",
+          "worst_roi": -0.058111327183206773,
+          "calmar": 0.3244200257117515,
+          "avg_weight": 1.0,
+          "trade_count": 24,
+          "rebal_buys": 24,
+          "rebal_sells": 0,
+          "total_fees": 72.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2024-12-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 24,
+          "total_invested": 240000.0,
+          "final_val": 249055.1,
+          "net_profit": 9055.1,
+          "roi": 0.037729579086942966,
+          "xirr": 0.03627161941790079,
+          "twr_ret": 0.0980083569969894,
+          "twr_cagr": 0.04802717525870559,
+          "vol_ann": 0.13285668229523237,
+          "sharpe": 0.27025421919624265,
+          "sortino": 0.2830280284754684,
+          "mdd": -0.14063749560185945,
+          "mdd_period": "2026-03-12~2026-06-30",
+          "worst_roi": -0.05468453025083475,
+          "calmar": 0.3414962350770885,
+          "avg_weight": 0.9907822429989643,
+          "trade_count": 24,
+          "rebal_buys": 24,
+          "rebal_sells": 0,
+          "total_fees": 72.02,
+          "non_dca_events": 2,
+          "sample_events": [
+            [
+              "2025-05-27",
+              "DIP_RELOAD",
+              5006.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-09-08",
+              "DIP_RELOAD",
+              20026.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2024-12-02",
+          "end_date": "2026-11-30",
+          "months_contributed": 24,
+          "total_invested": 240000.0,
+          "final_val": 234533.86,
+          "net_profit": -5466.14,
+          "roi": -0.022775597229905742,
+          "xirr": -0.02212343891883818,
+          "twr_ret": 0.00036548413657944145,
+          "twr_cagr": 0.00018335292251348,
+          "vol_ann": 0.11355870258759901,
+          "sharpe": -0.11727534301108998,
+          "sortino": -0.22045390381982416,
+          "mdd": -0.10273135376053844,
+          "mdd_period": "2025-11-13~2026-06-30",
+          "worst_roi": -0.05046616615188426,
+          "calmar": 0.0017847805543463036,
+          "avg_weight": 0.8051350397415162,
+          "trade_count": 48,
+          "rebal_buys": 31,
+          "rebal_sells": 17,
+          "total_fees": 782.48,
+          "non_dca_events": 32,
+          "sample_events": [
+            [
+              "2026-04-08",
+              "OVERHEAT_TRIM",
+              86177.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-04-17",
+              "DIP_RELOAD",
+              86201.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-14",
+              "OVERHEAT_TRIM",
+              91081.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-06-02",
+              "DIP_RELOAD",
+              101152.0,
+              "above_ma60"
+            ],
+            [
+              "2026-06-09",
+              "OVERHEAT_TRIM",
+              95105.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-21",
+              "DIP_RELOAD",
+              105315.0,
+              "above_ma60"
+            ],
+            [
+              "2026-09-28",
+              "OVERHEAT_TRIM",
+              110230.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-10-22",
+              "OVERHEAT_TRIM",
+              113491.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-10-30",
+              "DIP_RELOAD",
+              113513.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-06",
+              "OVERHEAT_TRIM",
+              119200.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-11-17",
+              "DIP_RELOAD",
+              119232.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-24",
+              "OVERHEAT_TRIM",
+              117030.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      },
+      "3Y": {
+        "composite": {
+          "start_date": "2023-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 36,
+          "total_invested": 360000.0,
+          "final_val": 388306.78,
+          "net_profit": 28306.78,
+          "roi": 0.07862993127393669,
+          "xirr": 0.049970895421161655,
+          "twr_ret": 0.25953945175358895,
+          "twr_cagr": 0.08000758218755433,
+          "vol_ann": 0.1324351798831721,
+          "sharpe": 0.4985807382098306,
+          "sortino": 0.6376897937948234,
+          "mdd": -0.14042316675514754,
+          "mdd_period": "2024-05-21~2024-09-13",
+          "worst_roi": -0.06527176762283449,
+          "calmar": 0.5697605604284769,
+          "avg_weight": 0.9168003244844722,
+          "trade_count": 51,
+          "rebal_buys": 40,
+          "rebal_sells": 11,
+          "total_fees": 438.3,
+          "non_dca_events": 19,
+          "sample_events": [
+            [
+              "2024-09-25",
+              "OVERHEAT_TRIM",
+              40582.0,
+              "high_vol_top_trim"
+            ],
+            [
+              "2024-10-30",
+              "DIP_RELOAD",
+              50650.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-11-06",
+              "OVERHEAT_TRIM",
+              31775.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2024-11-13",
+              "DIP_RELOAD",
+              31779.0,
+              "pullback_reload"
+            ],
+            [
+              "2025-07-11",
+              "OVERHEAT_TRIM",
+              54470.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-01-30",
+              "OVERHEAT_TRIM",
+              67338.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-03-03",
+              "OVERHEAT_TRIM",
+              76390.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-03-18",
+              "DIP_RELOAD",
+              81441.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              135594.0,
+              "high_vol_top_trim"
+            ],
+            [
+              "2026-08-14",
+              "DIP_RELOAD",
+              145796.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-08-31",
+              "OVERHEAT_TRIM",
+              92975.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-09-08",
+              "DIP_RELOAD",
+              102997.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2023-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 36,
+          "total_invested": 360000.0,
+          "final_val": 387204.52,
+          "net_profit": 27204.52,
+          "roi": 0.07556810213889698,
+          "xirr": 0.04807135925409867,
+          "twr_ret": 0.22829902968382498,
+          "twr_cagr": 0.07099742170512346,
+          "vol_ann": 0.15300439596023338,
+          "sharpe": 0.39588457942215016,
+          "sortino": 0.46612324219359597,
+          "mdd": -0.14544283282296266,
+          "mdd_period": "2024-05-21~2024-09-13",
+          "worst_roi": -0.07467825205544587,
+          "calmar": 0.4881465819050956,
+          "avg_weight": 1.0,
+          "trade_count": 36,
+          "rebal_buys": 36,
+          "rebal_sells": 0,
+          "total_fees": 108.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2023-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 36,
+          "total_invested": 360000.0,
+          "final_val": 389717.19,
+          "net_profit": 29717.19,
+          "roi": 0.08254774833275302,
+          "xirr": 0.05239624010004214,
+          "twr_ret": 0.27684406571690934,
+          "twr_cagr": 0.08493450059014385,
+          "vol_ann": 0.1483746321106021,
+          "sharpe": 0.49090229054521506,
+          "sortino": 0.6209704757742591,
+          "mdd": -0.14405653447613798,
+          "mdd_period": "2024-05-21~2024-09-13",
+          "worst_roi": -0.06774133522470016,
+          "calmar": 0.5895914468511159,
+          "avg_weight": 0.9638486163845704,
+          "trade_count": 35,
+          "rebal_buys": 35,
+          "rebal_sells": 0,
+          "total_fees": 108.04,
+          "non_dca_events": 3,
+          "sample_events": [
+            [
+              "2024-01-23",
+              "DIP_RELOAD",
+              10021.0,
+              "deep_dip_reload"
+            ],
+            [
+              "2024-03-13",
+              "DIP_RELOAD",
+              10007.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-10-30",
+              "DIP_RELOAD",
+              10013.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2023-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 36,
+          "total_invested": 360000.0,
+          "final_val": 358957.15,
+          "net_profit": -1042.85,
+          "roi": -0.0028968102875941426,
+          "xirr": -0.0018902835268423926,
+          "twr_ret": 0.05907027273411569,
+          "twr_cagr": 0.019327990249473403,
+          "vol_ann": 0.1294706790170899,
+          "sharpe": 0.059061732814599276,
+          "sortino": -0.00684716833102444,
+          "mdd": -0.10255984961598674,
+          "mdd_period": "2025-11-13~2026-06-30",
+          "worst_roi": -0.036246092350575965,
+          "calmar": 0.18845571948323733,
+          "avg_weight": 0.7977419016649376,
+          "trade_count": 65,
+          "rebal_buys": 44,
+          "rebal_sells": 21,
+          "total_fees": 1504.56,
+          "non_dca_events": 41,
+          "sample_events": [
+            [
+              "2026-04-08",
+              "OVERHEAT_TRIM",
+              150288.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-04-17",
+              "DIP_RELOAD",
+              150330.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-14",
+              "OVERHEAT_TRIM",
+              155230.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-06-02",
+              "DIP_RELOAD",
+              165350.0,
+              "above_ma60"
+            ],
+            [
+              "2026-06-09",
+              "OVERHEAT_TRIM",
+              158613.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-21",
+              "DIP_RELOAD",
+              168956.0,
+              "above_ma60"
+            ],
+            [
+              "2026-09-28",
+              "OVERHEAT_TRIM",
+              173978.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-10-22",
+              "OVERHEAT_TRIM",
+              176308.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-10-30",
+              "DIP_RELOAD",
+              176342.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-06",
+              "OVERHEAT_TRIM",
+              182437.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-11-17",
+              "DIP_RELOAD",
+              182487.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-24",
+              "OVERHEAT_TRIM",
+              179115.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      },
+      "4Y": {
+        "composite": {
+          "start_date": "2022-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 48,
+          "total_invested": 480000.0,
+          "final_val": 536724.7,
+          "net_profit": 56724.7,
+          "roi": 0.11817645402478694,
+          "xirr": 0.055430837664884616,
+          "twr_ret": 0.2882833795635469,
+          "twr_cagr": 0.06542206921506977,
+          "vol_ann": 0.12778599635073992,
+          "sharpe": 0.4041496486223696,
+          "sortino": 0.49971059293308884,
+          "mdd": -0.14117014518747129,
+          "mdd_period": "2024-05-21~2024-09-13",
+          "worst_roi": -0.04725989097563166,
+          "calmar": 0.46342708742128513,
+          "avg_weight": 0.9413932738144268,
+          "trade_count": 70,
+          "rebal_buys": 55,
+          "rebal_sells": 15,
+          "total_fees": 776.29,
+          "non_dca_events": 27,
+          "sample_events": [
+            [
+              "2024-09-25",
+              "OVERHEAT_TRIM",
+              92099.0,
+              "high_vol_top_trim"
+            ],
+            [
+              "2024-10-30",
+              "DIP_RELOAD",
+              102236.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-11-06",
+              "OVERHEAT_TRIM",
+              65638.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2024-11-13",
+              "DIP_RELOAD",
+              65646.0,
+              "pullback_reload"
+            ],
+            [
+              "2025-07-11",
+              "OVERHEAT_TRIM",
+              90068.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-01-30",
+              "OVERHEAT_TRIM",
+              104526.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-03-03",
+              "OVERHEAT_TRIM",
+              115551.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-03-18",
+              "DIP_RELOAD",
+              120626.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              193286.0,
+              "high_vol_top_trim"
+            ],
+            [
+              "2026-08-14",
+              "DIP_RELOAD",
+              203570.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-08-31",
+              "OVERHEAT_TRIM",
+              131421.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-09-08",
+              "DIP_RELOAD",
+              141451.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2022-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 48,
+          "total_invested": 480000.0,
+          "final_val": 535202.72,
+          "net_profit": 55202.72,
+          "roi": 0.11500566676114099,
+          "xirr": 0.05400835378329899,
+          "twr_ret": 0.2678696298364729,
+          "twr_cagr": 0.0611732640169762,
+          "vol_ann": 0.14385539589237545,
+          "sharpe": 0.3464201420782253,
+          "sortino": 0.4021418489390077,
+          "mdd": -0.14537091383569423,
+          "mdd_period": "2024-05-21~2024-09-13",
+          "worst_roi": -0.055434829640613414,
+          "calmar": 0.4208081410708982,
+          "avg_weight": 1.0,
+          "trade_count": 48,
+          "rebal_buys": 48,
+          "rebal_sells": 0,
+          "total_fees": 144.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2022-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 48,
+          "total_invested": 480000.0,
+          "final_val": 538467.55,
+          "net_profit": 58467.55,
+          "roi": 0.12180739923335038,
+          "xirr": 0.05705567431875931,
+          "twr_ret": 0.29184899937229813,
+          "twr_cagr": 0.06615900989291323,
+          "vol_ann": 0.14151551283716438,
+          "sharpe": 0.3829282176310408,
+          "sortino": 0.4607766021437713,
+          "mdd": -0.1447946190057553,
+          "mdd_period": "2024-05-21~2024-09-13",
+          "worst_roi": -0.04639016016440545,
+          "calmar": 0.45691621931256676,
+          "avg_weight": 0.9828731359884813,
+          "trade_count": 48,
+          "rebal_buys": 48,
+          "rebal_sells": 0,
+          "total_fees": 144.06,
+          "non_dca_events": 5,
+          "sample_events": [
+            [
+              "2022-12-13",
+              "DIP_RELOAD",
+              4003.0,
+              "pullback_reload"
+            ],
+            [
+              "2023-03-13",
+              "DIP_RELOAD",
+              5003.0,
+              "pullback_reload"
+            ],
+            [
+              "2023-05-19",
+              "DIP_RELOAD",
+              5005.0,
+              "pullback_reload"
+            ],
+            [
+              "2023-08-14",
+              "DIP_RELOAD",
+              15020.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-01-23",
+              "DIP_RELOAD",
+              15046.0,
+              "deep_dip_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2022-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 48,
+          "total_invested": 480000.0,
+          "final_val": 485500.5,
+          "net_profit": 5500.5,
+          "roi": 0.011459368722206653,
+          "xirr": 0.005606028739992655,
+          "twr_ret": 0.06281243939043923,
+          "twr_cagr": 0.0153568134591886,
+          "vol_ann": 0.1229833392487263,
+          "sharpe": 0.023301039413522285,
+          "sortino": -0.05035123053677722,
+          "mdd": -0.12204685658309611,
+          "mdd_period": "2023-05-08~2024-01-22",
+          "worst_roi": -0.04719699086481555,
+          "calmar": 0.1258271936625656,
+          "avg_weight": 0.8032647132442591,
+          "trade_count": 82,
+          "rebal_buys": 55,
+          "rebal_sells": 27,
+          "total_fees": 2451.38,
+          "non_dca_events": 52,
+          "sample_events": [
+            [
+              "2026-04-08",
+              "OVERHEAT_TRIM",
+              215492.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-04-17",
+              "DIP_RELOAD",
+              215551.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-14",
+              "OVERHEAT_TRIM",
+              220472.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-06-02",
+              "DIP_RELOAD",
+              230642.0,
+              "above_ma60"
+            ],
+            [
+              "2026-06-09",
+              "OVERHEAT_TRIM",
+              223204.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-21",
+              "DIP_RELOAD",
+              233682.0,
+              "above_ma60"
+            ],
+            [
+              "2026-09-28",
+              "OVERHEAT_TRIM",
+              238812.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-10-22",
+              "OVERHEAT_TRIM",
+              240194.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-10-30",
+              "DIP_RELOAD",
+              240241.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-06",
+              "OVERHEAT_TRIM",
+              246751.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-11-17",
+              "DIP_RELOAD",
+              246819.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-24",
+              "OVERHEAT_TRIM",
+              242259.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      },
+      "5Y": {
+        "composite": {
+          "start_date": "2021-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 60,
+          "total_invested": 600000.0,
+          "final_val": 699626.4,
+          "net_profit": 99626.4,
+          "roi": 0.16604399762107325,
+          "xirr": 0.060960018896384055,
+          "twr_ret": 0.4187809592454863,
+          "twr_cagr": 0.07251624894666486,
+          "vol_ann": 0.1398450880250806,
+          "sharpe": 0.42834430735873114,
+          "sortino": 0.5154579377088173,
+          "mdd": -0.14137749790585985,
+          "mdd_period": "2024-05-21~2024-09-13",
+          "worst_roi": -0.0839963401496141,
+          "calmar": 0.5129263851801354,
+          "avg_weight": 0.9301273053789123,
+          "trade_count": 93,
+          "rebal_buys": 70,
+          "rebal_sells": 23,
+          "total_fees": 1276.46,
+          "non_dca_events": 40,
+          "sample_events": [
+            [
+              "2024-09-25",
+              "OVERHEAT_TRIM",
+              148642.0,
+              "high_vol_top_trim"
+            ],
+            [
+              "2024-10-30",
+              "DIP_RELOAD",
+              158856.0,
+              "pullback_reload"
+            ],
+            [
+              "2024-11-06",
+              "OVERHEAT_TRIM",
+              102806.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2024-11-13",
+              "DIP_RELOAD",
+              102817.0,
+              "pullback_reload"
+            ],
+            [
+              "2025-07-11",
+              "OVERHEAT_TRIM",
+              129140.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-01-30",
+              "OVERHEAT_TRIM",
+              145343.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-03-03",
+              "OVERHEAT_TRIM",
+              158534.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-03-18",
+              "DIP_RELOAD",
+              163635.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-07-16",
+              "OVERHEAT_TRIM",
+              256608.0,
+              "high_vol_top_trim"
+            ],
+            [
+              "2026-08-14",
+              "DIP_RELOAD",
+              266982.0,
+              "pullback_reload"
+            ],
+            [
+              "2026-08-31",
+              "OVERHEAT_TRIM",
+              173620.0,
+              "moderate_overheat_trim"
+            ],
+            [
+              "2026-09-08",
+              "DIP_RELOAD",
+              183658.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "fixed_dca": {
+          "start_date": "2021-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 60,
+          "total_invested": 600000.0,
+          "final_val": 693703.11,
+          "net_profit": 93703.11,
+          "roi": 0.15617185481086038,
+          "xirr": 0.05756683446472212,
+          "twr_ret": 0.3385007416489354,
+          "twr_cagr": 0.06008592481891917,
+          "vol_ann": 0.1558845109800327,
+          "sharpe": 0.32467339925767796,
+          "sortino": 0.35273078348147335,
+          "mdd": -0.14535235175120553,
+          "mdd_period": "2024-05-21~2024-09-13",
+          "worst_roi": -0.09445716324008024,
+          "calmar": 0.41338116717757767,
+          "avg_weight": 1.0,
+          "trade_count": 60,
+          "rebal_buys": 60,
+          "rebal_sells": 0,
+          "total_fees": 180.0,
+          "non_dca_events": 0,
+          "sample_events": []
+        },
+        "buy_only_smart_dca": {
+          "start_date": "2021-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 60,
+          "total_invested": 600000.0,
+          "final_val": 697492.94,
+          "net_profit": 97492.94,
+          "roi": 0.16248822825778397,
+          "xirr": 0.05974090342055867,
+          "twr_ret": 0.36904434196373126,
+          "twr_cagr": 0.06488372663593478,
+          "vol_ann": 0.1534136165540357,
+          "sharpe": 0.35686052679543534,
+          "sortino": 0.4024313807147064,
+          "mdd": -0.14499761817438916,
+          "mdd_period": "2024-05-21~2024-09-13",
+          "worst_roi": -0.093712342731331,
+          "calmar": 0.4474813272994518,
+          "avg_weight": 0.9827803367931103,
+          "trade_count": 55,
+          "rebal_buys": 55,
+          "rebal_sells": 0,
+          "total_fees": 180.08,
+          "non_dca_events": 2,
+          "sample_events": [
+            [
+              "2021-12-20",
+              "DIP_RELOAD",
+              5005.0,
+              "pullback_reload"
+            ],
+            [
+              "2022-04-21",
+              "DIP_RELOAD",
+              10010.0,
+              "pullback_reload"
+            ]
+          ]
+        },
+        "naive_trend_dca": {
+          "start_date": "2021-12-01",
+          "end_date": "2026-11-30",
+          "months_contributed": 60,
+          "total_invested": 600000.0,
+          "final_val": 609773.02,
+          "net_profit": 9773.02,
+          "roi": 0.016288370586315715,
+          "xirr": 0.006378808211539869,
+          "twr_ret": -0.002579382994253532,
+          "twr_cagr": -0.0005167632952632895,
+          "vol_ann": 0.12844808222472665,
+          "sharpe": -0.09514936147434669,
+          "sortino": -0.20937170017833356,
+          "mdd": -0.14855393695601582,
+          "mdd_period": "2022-01-11~2022-12-26",
+          "worst_roi": -0.09020314414202324,
+          "calmar": -0.003478624032806979,
+          "avg_weight": 0.7961940710492472,
+          "trade_count": 107,
+          "rebal_buys": 72,
+          "rebal_sells": 35,
+          "total_fees": 3624.41,
+          "non_dca_events": 69,
+          "sample_events": [
+            [
+              "2026-04-08",
+              "OVERHEAT_TRIM",
+              279525.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-04-17",
+              "DIP_RELOAD",
+              279602.0,
+              "above_ma60"
+            ],
+            [
+              "2026-05-14",
+              "OVERHEAT_TRIM",
+              284543.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-06-02",
+              "DIP_RELOAD",
+              294763.0,
+              "above_ma60"
+            ],
+            [
+              "2026-06-09",
+              "OVERHEAT_TRIM",
+              286636.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-07-21",
+              "DIP_RELOAD",
+              297246.0,
+              "above_ma60"
+            ],
+            [
+              "2026-09-28",
+              "OVERHEAT_TRIM",
+              302483.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-10-22",
+              "OVERHEAT_TRIM",
+              302935.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-10-30",
+              "DIP_RELOAD",
+              302993.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-06",
+              "OVERHEAT_TRIM",
+              309911.0,
+              "below_ma60_cut"
+            ],
+            [
+              "2026-11-17",
+              "DIP_RELOAD",
+              309997.0,
+              "above_ma60"
+            ],
+            [
+              "2026-11-24",
+              "OVERHEAT_TRIM",
+              304270.0,
+              "below_ma60_cut"
+            ]
+          ]
+        }
+      }
+    },
+    "ablation_5y": {
+      "composite": {
+        "start_date": "2021-12-01",
+        "end_date": "2026-11-30",
+        "months_contributed": 60,
+        "total_invested": 600000.0,
+        "final_val": 699626.4,
+        "net_profit": 99626.4,
+        "roi": 0.16604399762107325,
+        "xirr": 0.060960018896384055,
+        "twr_ret": 0.4187809592454863,
+        "twr_cagr": 0.07251624894666486,
+        "vol_ann": 0.1398450880250806,
+        "sharpe": 0.42834430735873114,
+        "sortino": 0.5154579377088173,
+        "mdd": -0.14137749790585985,
+        "mdd_period": "2024-05-21~2024-09-13",
+        "worst_roi": -0.0839963401496141,
+        "calmar": 0.5129263851801354,
+        "avg_weight": 0.9301273053789123,
+        "trade_count": 93,
+        "rebal_buys": 70,
+        "rebal_sells": 23,
+        "total_fees": 1276.46,
+        "non_dca_events": 40,
+        "sample_events": [
+          [
+            "2024-09-25",
+            "OVERHEAT_TRIM",
+            148642.0,
+            "high_vol_top_trim"
+          ],
+          [
+            "2024-10-30",
+            "DIP_RELOAD",
+            158856.0,
+            "pullback_reload"
+          ],
+          [
+            "2024-11-06",
+            "OVERHEAT_TRIM",
+            102806.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2024-11-13",
+            "DIP_RELOAD",
+            102817.0,
+            "pullback_reload"
+          ],
+          [
+            "2025-07-11",
+            "OVERHEAT_TRIM",
+            129140.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2026-01-30",
+            "OVERHEAT_TRIM",
+            145343.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2026-03-03",
+            "OVERHEAT_TRIM",
+            158534.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2026-03-18",
+            "DIP_RELOAD",
+            163635.0,
+            "pullback_reload"
+          ],
+          [
+            "2026-07-16",
+            "OVERHEAT_TRIM",
+            256608.0,
+            "high_vol_top_trim"
+          ],
+          [
+            "2026-08-14",
+            "DIP_RELOAD",
+            266982.0,
+            "pullback_reload"
+          ],
+          [
+            "2026-08-31",
+            "OVERHEAT_TRIM",
+            173620.0,
+            "moderate_overheat_trim"
+          ],
+          [
+            "2026-09-08",
+            "DIP_RELOAD",
+            183658.0,
+            "pullback_reload"
+          ]
+        ]
+      },
+      "fixed_dca": {
+        "start_date": "2021-12-01",
+        "end_date": "2026-11-30",
+        "months_contributed": 60,
+        "total_invested": 600000.0,
+        "final_val": 693703.11,
+        "net_profit": 93703.11,
+        "roi": 0.15617185481086038,
+        "xirr": 0.05756683446472212,
+        "twr_ret": 0.3385007416489354,
+        "twr_cagr": 0.06008592481891917,
+        "vol_ann": 0.1558845109800327,
+        "sharpe": 0.32467339925767796,
+        "sortino": 0.35273078348147335,
+        "mdd": -0.14535235175120553,
+        "mdd_period": "2024-05-21~2024-09-13",
+        "worst_roi": -0.09445716324008024,
+        "calmar": 0.41338116717757767,
+        "avg_weight": 1.0,
+        "trade_count": 60,
+        "rebal_buys": 60,
+        "rebal_sells": 0,
+        "total_fees": 180.0,
+        "non_dca_events": 0,
+        "sample_events": []
+      },
+      "buy_only_smart_dca": {
+        "start_date": "2021-12-01",
+        "end_date": "2026-11-30",
+        "months_contributed": 60,
+        "total_invested": 600000.0,
+        "final_val": 697492.94,
+        "net_profit": 97492.94,
+        "roi": 0.16248822825778397,
+        "xirr": 0.05974090342055867,
+        "twr_ret": 0.36904434196373126,
+        "twr_cagr": 0.06488372663593478,
+        "vol_ann": 0.1534136165540357,
+        "sharpe": 0.35686052679543534,
+        "sortino": 0.4024313807147064,
+        "mdd": -0.14499761817438916,
+        "mdd_period": "2024-05-21~2024-09-13",
+        "worst_roi": -0.093712342731331,
+        "calmar": 0.4474813272994518,
+        "avg_weight": 0.9827803367931103,
+        "trade_count": 55,
+        "rebal_buys": 55,
+        "rebal_sells": 0,
+        "total_fees": 180.08,
+        "non_dca_events": 2,
+        "sample_events": [
+          [
+            "2021-12-20",
+            "DIP_RELOAD",
+            5005.0,
+            "pullback_reload"
+          ],
+          [
+            "2022-04-21",
+            "DIP_RELOAD",
+            10010.0,
+            "pullback_reload"
+          ]
+        ]
+      },
+      "naive_trend_dca": {
+        "start_date": "2021-12-01",
+        "end_date": "2026-11-30",
+        "months_contributed": 60,
+        "total_invested": 600000.0,
+        "final_val": 609773.02,
+        "net_profit": 9773.02,
+        "roi": 0.016288370586315715,
+        "xirr": 0.006378808211539869,
+        "twr_ret": -0.002579382994253532,
+        "twr_cagr": -0.0005167632952632895,
+        "vol_ann": 0.12844808222472665,
+        "sharpe": -0.09514936147434669,
+        "sortino": -0.20937170017833356,
+        "mdd": -0.14855393695601582,
+        "mdd_period": "2022-01-11~2022-12-26",
+        "worst_roi": -0.09020314414202324,
+        "calmar": -0.003478624032806979,
+        "avg_weight": 0.7961940710492472,
+        "trade_count": 107,
+        "rebal_buys": 72,
+        "rebal_sells": 35,
+        "total_fees": 3624.41,
+        "non_dca_events": 69,
+        "sample_events": [
+          [
+            "2026-04-08",
+            "OVERHEAT_TRIM",
+            279525.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-04-17",
+            "DIP_RELOAD",
+            279602.0,
+            "above_ma60"
+          ],
+          [
+            "2026-05-14",
+            "OVERHEAT_TRIM",
+            284543.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-06-02",
+            "DIP_RELOAD",
+            294763.0,
+            "above_ma60"
+          ],
+          [
+            "2026-06-09",
+            "OVERHEAT_TRIM",
+            286636.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-07-21",
+            "DIP_RELOAD",
+            297246.0,
+            "above_ma60"
+          ],
+          [
+            "2026-09-28",
+            "OVERHEAT_TRIM",
+            302483.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-10-22",
+            "OVERHEAT_TRIM",
+            302935.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-10-30",
+            "DIP_RELOAD",
+            302993.0,
+            "above_ma60"
+          ],
+          [
+            "2026-11-06",
+            "OVERHEAT_TRIM",
+            309911.0,
+            "below_ma60_cut"
+          ],
+          [
+            "2026-11-17",
+            "DIP_RELOAD",
+            309997.0,
+            "above_ma60"
+          ],
+          [
+            "2026-11-24",
+            "OVERHEAT_TRIM",
+            304270.0,
+            "below_ma60_cut"
+          ]
+        ]
+      }
+    },
+    "rolling_1y": {
+      "windows": 48,
+      "comp_positive_rate": 0.9375,
+      "fix_positive_rate": 0.9166666666666666,
+      "beat_roi_rate": 0.75,
+      "beat_mdd_rate": 0.875,
+      "beat_sharpe_rate": 0.875,
+      "avg_roi_alpha": 0.0049796611870805765,
+      "avg_mdd_reduction": 0.010524954962059803,
+      "avg_sharpe_gain": 0.139943149327491
+    },
+    "rolling_2y": {
+      "windows": 36,
+      "comp_positive_rate": 0.9722222222222222,
+      "fix_positive_rate": 0.9722222222222222,
+      "beat_roi_rate": 0.6944444444444444,
+      "beat_mdd_rate": 1.0,
+      "beat_sharpe_rate": 0.9722222222222222,
+      "avg_roi_alpha": 0.005757125621302761,
+      "avg_mdd_reduction": 0.005920244522928408,
+      "avg_sharpe_gain": 0.1151811819935152
+    },
+    "rolling_3y": {
+      "windows": 24,
+      "comp_positive_rate": 1.0,
+      "fix_positive_rate": 1.0,
+      "beat_roi_rate": 0.875,
+      "beat_mdd_rate": 1.0,
+      "beat_sharpe_rate": 1.0,
+      "avg_roi_alpha": 0.004412982388700952,
+      "avg_mdd_reduction": 0.004261865873599442,
+      "avg_sharpe_gain": 0.09725037395129286
+    }
+  },
+  "515450_sensitivity": [
+    {
+      "scenario": "基准参数 (Bias20=3.0%, 货基2.0%, 费0.03%)",
+      "1y_roi": 0.08883161313469046,
+      "1y_shp": 0.6471254188314063,
+      "3y_roi": 0.18788086008085458,
+      "3y_shp": 0.9873961281265119,
+      "5y_roi": 0.35019471549852565,
+      "5y_xirr": 0.1198708346937725,
+      "5y_mdd": -0.12975761126874696,
+      "5y_shp": 0.7617172667920954,
+      "5y_fees": 1130.04
+    },
+    {
+      "scenario": "更严格止盈 (Bias20=2.5%, Bias60=5.0%)",
+      "1y_roi": 0.09046778372409525,
+      "1y_shp": 0.6667794620057808,
+      "3y_roi": 0.18526380266656273,
+      "3y_shp": 0.9757891739965528,
+      "5y_roi": 0.3368412701750536,
+      "5y_xirr": 0.11585311843470601,
+      "5y_mdd": -0.1298808131260144,
+      "5y_shp": 0.7303982848254188,
+      "5y_fees": 1358.19
+    },
+    {
+      "scenario": "更宽松止盈 (Bias20=3.5%, Bias60=6.5%)",
+      "1y_roi": 0.08990063830418049,
+      "1y_shp": 0.6685730627033336,
+      "3y_roi": 0.18867641889012243,
+      "3y_shp": 1.0063648967010366,
+      "5y_roi": 0.3546116027563748,
+      "5y_xirr": 0.12119183926141872,
+      "5y_mdd": -0.12975761126874696,
+      "5y_shp": 0.7737474978838093,
+      "5y_fees": 986.96
+    },
+    {
+      "scenario": "更保守底仓 (极端降仓至50%/温和70%)",
+      "1y_roi": 0.09013393563213445,
+      "1y_shp": 0.6613337666295106,
+      "3y_roi": 0.19024996527988924,
+      "3y_shp": 1.0097304191524856,
+      "5y_roi": 0.35100252291948664,
+      "5y_xirr": 0.12011272644385236,
+      "5y_mdd": -0.1287290840298494,
+      "5y_shp": 0.7713038435762667,
+      "5y_fees": 1348.29
+    },
+    {
+      "scenario": "低利率压力 (货基收益降至 1.2%)",
+      "1y_roi": 0.0884870999938221,
+      "1y_shp": 0.6425447069887917,
+      "3y_roi": 0.18716940947120375,
+      "3y_shp": 0.9819067312369112,
+      "5y_roi": 0.34857346127338684,
+      "5y_xirr": 0.11938496644575747,
+      "5y_mdd": -0.12981531279047276,
+      "5y_shp": 0.7569931781918775,
+      "5y_fees": 1128.99
+    },
+    {
+      "scenario": "零现金利息压力 (现金 0% 利息)",
+      "1y_roi": 0.08797066447690916,
+      "1y_shp": 0.6356759350213388,
+      "3y_roi": 0.1861036531187752,
+      "3y_shp": 0.9736747526742257,
+      "5y_roi": 0.3461474138695433,
+      "5y_xirr": 0.11865692252539208,
+      "5y_mdd": -0.12990185081823324,
+      "5y_shp": 0.7499088962203733,
+      "5y_fees": 1127.41
+    },
+    {
+      "scenario": "3倍交易成本压力 (单边0.09%含高滑点)",
+      "1y_roi": 0.0870826737233188,
+      "1y_shp": 0.6261014469454613,
+      "3y_roi": 0.18528407974153804,
+      "3y_shp": 0.9745817535708903,
+      "5y_roi": 0.34561546832804035,
+      "5y_xirr": 0.11849712950850648,
+      "5y_mdd": -0.13009855084561306,
+      "5y_shp": 0.7499176004973845,
+      "5y_fees": 3382.99
+    }
+  ]
+}

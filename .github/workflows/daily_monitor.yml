@@ -1,0 +1,47 @@
+name: 008163 每日交易日信号监控
+
+on:
+  schedule:
+    # 北京时间 14:15 (UTC 06:15)，周一至周五运行
+    # 预留约 10-15 分钟 GitHub Actions 排队缓冲，确保在 14:20-14:30 收到邮件，留足 15:00 前下单时间
+    - cron: "15 6 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      force_email:
+        description: "即使无买卖信号也强制发送测试邮件 (true/false)"
+        required: false
+        default: "true"
+        type: boolean
+      ignore_holiday:
+        description: "忽略休市校验，用于周末/盘前手动测试 (true/false)"
+        required: false
+        default: "true"
+        type: boolean
+      temp_override:
+        description: "可选：临时指定南方红利温度计读数(0-100)，留空则按 portfolio.json 或自动拥挤度计算"
+        required: false
+        default: ""
+        type: string
+
+jobs:
+  check-and-notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run 008163 intraday signal monitor
+        env:
+          QQ_EMAIL: ${{ secrets.QQ_EMAIL }}
+          QQ_SMTP_AUTH_CODE: ${{ secrets.QQ_SMTP_AUTH_CODE }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          FORCE_EMAIL: ${{ inputs.force_email || 'false' }}
+          IGNORE_HOLIDAY: ${{ inputs.ignore_holiday || 'false' }}
+          TEMP_OVERRIDE: ${{ inputs.temp_override || '' }}
+        run: python3 monitor.py

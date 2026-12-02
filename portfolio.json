@@ -1,0 +1,15 @@
+{
+  "target_fund_code": "008163",
+  "target_fund_name": "南方标普中国A股大盘红利低波50ETF联接A",
+  "mother_etf_code": "515450",
+  "fund_val": 18000,
+  "cash_pool": 4000,
+  "monthly_budget": 4000,
+  "last_deposit_month": "2026-12",
+  "last_rebalance_date": "",
+  "manual_temp": 95,
+  "manual_temp_date": "2026-12-01",
+  "manual_temp_valid_days": 14,
+  "min_trade_yuan": 2000,
+  "always_email_on_monthly_dca_day": true
+}
